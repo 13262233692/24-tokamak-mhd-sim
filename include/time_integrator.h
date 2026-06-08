@@ -25,13 +25,13 @@ private:
 
     void applyBoundaryConditions(std::vector<double>& U);
 
-    void step(std::vector<double>& U, double dt);
-
-    void explicitStep(std::vector<double>& U, double dt);
-
     void implicitStep(std::vector<double>& U, double dt);
 
     double computeGlobalResidual(const std::vector<double>& U);
+
+    double computeAdaptiveDt(const std::vector<double>& U);
+
+    bool hasNaN(const std::vector<double>& U) const;
 
     const ToroidalGrid& grid_;
     const MPIDomain& domain_;

@@ -19,7 +19,10 @@ struct Config {
     double p0 = 0.01;
     double gamma = 5.0 / 3.0;
     double dt = 1e-4;
-    int num_steps = 10000;
+    double dt_min = 1e-12;
+    double dt_max = 1e-3;
+    double cfl_number = 0.4;
+    double t_final = 1.0;
     int output_interval = 100;
     double solver_tol = 1e-8;
     int solver_max_iter = 500;

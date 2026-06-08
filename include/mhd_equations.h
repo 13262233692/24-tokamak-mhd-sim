@@ -28,6 +28,8 @@ public:
                       std::vector<double>& Br,
                       std::vector<double>& Bt) const;
 
+    double computeLocalCFLDt(const std::vector<double>& U) const;
+
 private:
     double fetchVar(const std::vector<double>& U, int local_i, int j, int var) const;
 

@@ -25,8 +25,11 @@ int main(int argc, char** argv) {
     config.rho0 = 1.0;
     config.p0 = 0.01;
     config.gamma = 5.0 / 3.0;
-    config.dt = 1e-4;
-    config.num_steps = 10000;
+    config.dt = 1e-5;
+    config.dt_min = 1e-14;
+    config.dt_max = 1e-4;
+    config.cfl_number = 0.4;
+    config.t_final = 1.0;
     config.output_interval = 100;
     config.solver_tol = 1e-8;
     config.solver_max_iter = 500;
@@ -36,6 +39,9 @@ int main(int argc, char** argv) {
         std::cout << "=== Tokamak MHD Simulation ===" << std::endl;
         std::cout << "Grid size: " << config.Nr << " x " << config.Ntheta << std::endl;
         std::cout << "Number of MPI processes: " << size << std::endl;
+        std::cout << "CFL number: " << config.cfl_number << std::endl;
+        std::cout << "t_final: " << config.t_final << std::endl;
+        std::cout << "dt range: [" << config.dt_min << ", " << config.dt_max << "]" << std::endl;
     }
 
     ToroidalGrid grid(config.Nr, config.Ntheta, config.minor_radius);

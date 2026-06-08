@@ -291,4 +291,45 @@ void MHDEquations::extractState(const std::vector<double>& U,
     }
 }
 
+double MHDEquations::computeLocalCFLDt(const std::vector<double>& U) const {
+    int go = domain_.ghost_offset();
+    int local_nr = domain_.local_nr();
+    double dr = grid_.dr();
+    double dth = grid_.dtheta();
+
+    double local_dt_min = 1e30;
+
+    for (int li = 0; li < local_nr; ++li) {
+        int local_i = go + li;
+        int gi = domain_.localToGlobalI(local_i);
+        double ri = grid_.r(gi);
+
+        for (int j = 0; j < ntheta_; ++j) {
+            double rho = fetchVar(U, local_i, j, RHO);
+            double p = fetchVar(U, local_i, j, P);
+            double vr = fetchVar(U, local_i, j, VR);
+            double vt = fetchVar(U, local_i, j, VT);
+            double Br = fetchVar(U, local_i, j, BR);
+            double Bt = fetchVar(U, local_i, j, BT);
+
+            double rho_safe = (std::abs(rho) > 1e-12) ? rho : 1e-12;
+            double p_safe = (std::abs(p) > 1e-20) ? p : 1e-20;
+
+            double B2 = Br * Br + Bt * Bt;
+            double v_fast = std::sqrt(B2 / rho_safe + cfg_.gamma * p_safe / rho_safe);
+
+            double speed_r = std::abs(vr) + v_fast;
+            double speed_t = std::abs(vt) + v_fast;
+
+            double dt_r = (speed_r > 1e-30) ? dr / speed_r : 1e30;
+            double dt_t = (ri > 1e-14 && speed_t > 1e-30) ? (ri * dth) / speed_t : 1e30;
+
+            double dt_local = std::min(dt_r, dt_t);
+            local_dt_min = std::min(local_dt_min, dt_local);
+        }
+    }
+
+    return local_dt_min;
+}
+
 }
