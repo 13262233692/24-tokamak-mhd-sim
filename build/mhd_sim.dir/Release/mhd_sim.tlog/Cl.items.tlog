@@ -5,3 +5,4 @@ D:\SOLO-9\24-tokamak-mhd-sim\src\mhd_equations.cpp;D:\SOLO-9\24-tokamak-mhd-sim\
 D:\SOLO-9\24-tokamak-mhd-sim\src\sparse_solver.cpp;D:\SOLO-9\24-tokamak-mhd-sim\build\mhd_sim.dir\Release\sparse_solver.obj
 D:\SOLO-9\24-tokamak-mhd-sim\src\hdf5_writer.cpp;D:\SOLO-9\24-tokamak-mhd-sim\build\mhd_sim.dir\Release\hdf5_writer.obj
 D:\SOLO-9\24-tokamak-mhd-sim\src\time_integrator.cpp;D:\SOLO-9\24-tokamak-mhd-sim\build\mhd_sim.dir\Release\time_integrator.obj
+D:\SOLO-9\24-tokamak-mhd-sim\src\divergence_cleaner.cpp;D:\SOLO-9\24-tokamak-mhd-sim\build\mhd_sim.dir\Release\divergence_cleaner.obj

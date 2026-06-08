@@ -22,6 +22,9 @@
     <ClCompile Include="D:\SOLO-9\24-tokamak-mhd-sim\src\time_integrator.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="D:\SOLO-9\24-tokamak-mhd-sim\src\divergence_cleaner.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <CustomBuild Include="D:\SOLO-9\24-tokamak-mhd-sim\CMakeLists.txt" />

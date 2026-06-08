@@ -24,6 +24,7 @@ add_executable(mhd_sim
     src/sparse_solver.cpp
     src/hdf5_writer.cpp
     src/time_integrator.cpp
+    src/divergence_cleaner.cpp
 )
 
 target_include_directories(mhd_sim PRIVATE include)

@@ -5,6 +5,7 @@
 #include "mpi_domain.h"
 #include "mhd_equations.h"
 #include "sparse_solver.h"
+#include "divergence_cleaner.h"
 #include "hdf5_writer.h"
 
 namespace mhd {
@@ -15,6 +16,7 @@ public:
                    const MPIDomain& domain,
                    MHDEquations& equations,
                    DistributedSolver& solver,
+                   DivergenceCleaner& cleaner,
                    HDF5Writer& writer,
                    const Config& cfg);
 
@@ -37,6 +39,7 @@ private:
     const MPIDomain& domain_;
     MHDEquations& equations_;
     DistributedSolver& solver_;
+    DivergenceCleaner& cleaner_;
     HDF5Writer& writer_;
     Config cfg_;
 };

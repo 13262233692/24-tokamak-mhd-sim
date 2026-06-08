@@ -200233,3 +200233,475 @@ events:
         - "C:/Program Files/CMake"
         - "C:/Program Files (x86)/tokamak-mhd-sim"
 ...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1447 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1491 (_MPI_try_staged_settings)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1814 (_MPI_check_lang_works)"
+      - "CMakeLists.txt:8 (find_package)"
+    description: "The MPI test test_mpi for CXX in mode normal"
+    directories:
+      source: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-u7cv2k"
+      binary: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-u7cv2k"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "MPI_RESULT_CXX_test_mpi_normal"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-u7cv2k'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_ec2f2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.14.40+3e7442088
+        生成启动时间为 2026/6/8 13:58:49。
+        
+        节点 1 上的项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-u7cv2k\\cmTC_ec2f2.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-u7cv2k\\Debug\\”。
+          正在创建目录“cmTC_ec2f2.dir\\Debug\\cmTC_ec2f2.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_ec2f2.dir\\Debug\\cmTC_ec2f2.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_ec2f2.dir\\Debug\\cmTC_ec2f2.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_ec2f2.dir\\Debug\\\\" /Fd"cmTC_ec2f2.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  /external:I "D:/SOLO-9/24-tokamak-mhd-sim" /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-u7cv2k\\test_mpi.cpp"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35227 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_ec2f2.dir\\Debug\\\\" /Fd"cmTC_ec2f2.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  /external:I "D:/SOLO-9/24-tokamak-mhd-sim" /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-u7cv2k\\test_mpi.cpp"
+          test_mpi.cpp
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-u7cv2k\\Debug\\cmTC_ec2f2.exe" /INCREMENTAL /ILK:"cmTC_ec2f2.dir\\Debug\\cmTC_ec2f2.ilk" /NOLOGO "C:\\Program Files (x86)\\Microsoft SDKs\\MPI\\Lib\\x64\\msmpi.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-u7cv2k/Debug/cmTC_ec2f2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-u7cv2k/Debug/cmTC_ec2f2.lib" /MACHINE:X64  /machine:x64 cmTC_ec2f2.dir\\Debug\\test_mpi.obj
+          cmTC_ec2f2.vcxproj -> D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-u7cv2k\\Debug\\cmTC_ec2f2.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_ec2f2.dir\\Debug\\cmTC_ec2f2.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_ec2f2.dir\\Debug\\cmTC_ec2f2.tlog\\cmTC_ec2f2.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-u7cv2k\\cmTC_ec2f2.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:01.50
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1447 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindMPI.cmake:1841 (_MPI_try_staged_settings)"
+      - "CMakeLists.txt:8 (find_package)"
+    description: "The MPI test test_mpi for CXX in mode MPICXX"
+    directories:
+      source: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-y1e2eh"
+      binary: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-y1e2eh"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "MPI_RESULT_CXX_test_mpi_MPICXX"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-y1e2eh'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_da132.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.14.40+3e7442088
+        生成启动时间为 2026/6/8 13:58:51。
+        
+        节点 1 上的项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-y1e2eh\\cmTC_da132.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-y1e2eh\\Debug\\”。
+          正在创建目录“cmTC_da132.dir\\Debug\\cmTC_da132.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_da132.dir\\Debug\\cmTC_da132.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_da132.dir\\Debug\\cmTC_da132.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_da132.dir\\Debug\\\\" /Fd"cmTC_da132.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  /external:I "D:/SOLO-9/24-tokamak-mhd-sim" /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-y1e2eh\\test_mpi.cpp"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35227 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_da132.dir\\Debug\\\\" /Fd"cmTC_da132.dir\\Debug\\vc143.pdb" /external:W0 /TP /errorReport:queue  /external:I "D:/SOLO-9/24-tokamak-mhd-sim" /external:I "C:/Program Files (x86)/Microsoft SDKs/MPI/Include" "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-y1e2eh\\test_mpi.cpp"
+          test_mpi.cpp
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-y1e2eh\\Debug\\cmTC_da132.exe" /INCREMENTAL /ILK:"cmTC_da132.dir\\Debug\\cmTC_da132.ilk" /NOLOGO "C:\\Program Files (x86)\\Microsoft SDKs\\MPI\\Lib\\x64\\msmpi.lib" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-y1e2eh/Debug/cmTC_da132.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-y1e2eh/Debug/cmTC_da132.lib" /MACHINE:X64  /machine:x64 cmTC_da132.dir\\Debug\\test_mpi.obj
+          cmTC_da132.vcxproj -> D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-y1e2eh\\Debug\\cmTC_da132.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_da132.dir\\Debug\\cmTC_da132.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_da132.dir\\Debug\\cmTC_da132.tlog\\cmTC_da132.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-y1e2eh\\cmTC_da132.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.89
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "build/_deps/eigen3-src/CMakeLists.txt:71 (check_cxx_compiler_flag)"
+      - "build/_deps/eigen3-src/CMakeLists.txt:88 (ei_add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test COMPILER_SUPPORT_std=cpp03"
+    directories:
+      source: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-snlmpy"
+      binary: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-snlmpy"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-src/cmake"
+    buildResult:
+      variable: "COMPILER_SUPPORT_std=cpp03"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-snlmpy'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f7da0.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.14.40+3e7442088
+        生成启动时间为 2026/6/8 13:58:54。
+        
+        节点 1 上的项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-snlmpy\\cmTC_f7da0.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-snlmpy\\Debug\\”。
+          正在创建目录“cmTC_f7da0.dir\\Debug\\cmTC_f7da0.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_f7da0.dir\\Debug\\cmTC_f7da0.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_f7da0.dir\\Debug\\cmTC_f7da0.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D COMPILER_SUPPORT_std=cpp03 /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_f7da0.dir\\Debug\\\\" /Fd"cmTC_f7da0.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue  -std=c++03 "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-snlmpy\\src.cxx"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35227 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D COMPILER_SUPPORT_std=cpp03 /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_f7da0.dir\\Debug\\\\" /Fd"cmTC_f7da0.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue  -std=c++03 "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-snlmpy\\src.cxx"
+        cl : 命令行  warning D9002: 忽略未知选项“-std=c++03” [D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-snlmpy\\cmTC_f7da0.vcxproj]
+          src.cxx
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-snlmpy\\Debug\\cmTC_f7da0.exe" /INCREMENTAL /ILK:"cmTC_f7da0.dir\\Debug\\cmTC_f7da0.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-snlmpy/Debug/cmTC_f7da0.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-snlmpy/Debug/cmTC_f7da0.lib" /MACHINE:X64  /machine:x64 cmTC_f7da0.dir\\Debug\\src.obj
+          cmTC_f7da0.vcxproj -> D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-snlmpy\\Debug\\cmTC_f7da0.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_f7da0.dir\\Debug\\cmTC_f7da0.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_f7da0.dir\\Debug\\cmTC_f7da0.tlog\\cmTC_f7da0.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-snlmpy\\cmTC_f7da0.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+        
+        “D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-snlmpy\\cmTC_f7da0.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          cl : 命令行  warning D9002: 忽略未知选项“-std=c++03” [D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-snlmpy\\cmTC_f7da0.vcxproj]
+        
+            1 个警告
+            0 个错误
+        
+        已用时间 00:00:00.79
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineVSServicePack.cmake:145 (try_compile)"
+      - "build/_deps/eigen3-src/cmake/EigenDetermineVSServicePack.cmake:8 (_DetermineVSServicePack_CheckVersionWithTryCompile)"
+      - "build/_deps/eigen3-src/cmake/EigenTesting.cmake:460 (EigenDetermineVSServicePack)"
+      - "build/_deps/eigen3-src/cmake/EigenTesting.cmake:598 (ei_get_compilerver)"
+      - "build/_deps/eigen3-src/cmake/EigenConfigureTesting.cmake:8 (ei_set_build_string)"
+      - "build/_deps/eigen3-src/CMakeLists.txt:487 (include)"
+    directories:
+      source: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-af9nnv"
+      binary: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-af9nnv"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc /EHsc /wd4127 /wd4505 /wd4714"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-src/cmake"
+    buildResult:
+      variable: "_CompileResult"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-af9nnv'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_13895.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.14.40+3e7442088
+        生成启动时间为 2026/6/8 13:59:02。
+        
+        节点 1 上的项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-af9nnv\\cmTC_13895.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-af9nnv\\Debug\\”。
+          正在创建目录“cmTC_13895.dir\\Debug\\cmTC_13895.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_13895.dir\\Debug\\cmTC_13895.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_13895.dir\\Debug\\cmTC_13895.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_13895.dir\\Debug\\\\" /Fd"cmTC_13895.dir\\Debug\\vc143.pdb" /external:W1 /TP /wd4127 /wd4505 /wd4714 /errorReport:queue "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\return0.cc"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35227 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_13895.dir\\Debug\\\\" /Fd"cmTC_13895.dir\\Debug\\vc143.pdb" /external:W1 /TP /wd4127 /wd4505 /wd4714 /errorReport:queue "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\return0.cc"
+          return0.cc
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-af9nnv\\Debug\\cmTC_13895.exe" /INCREMENTAL /ILK:"cmTC_13895.dir\\Debug\\cmTC_13895.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-af9nnv/Debug/cmTC_13895.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-af9nnv/Debug/cmTC_13895.lib" /MACHINE:X64  /machine:x64 cmTC_13895.dir\\Debug\\return0.obj
+          cmTC_13895.vcxproj -> D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-af9nnv\\Debug\\cmTC_13895.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_13895.dir\\Debug\\cmTC_13895.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_13895.dir\\Debug\\cmTC_13895.tlog\\cmTC_13895.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-af9nnv\\cmTC_13895.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.76
+        
+      exitCode: 0
+  -
+    kind: "try_run-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineVSServicePack.cmake:166 (try_run)"
+      - "build/_deps/eigen3-src/cmake/EigenDetermineVSServicePack.cmake:10 (_DetermineVSServicePack_CheckVersionWithTryRun)"
+      - "build/_deps/eigen3-src/cmake/EigenTesting.cmake:460 (EigenDetermineVSServicePack)"
+      - "build/_deps/eigen3-src/cmake/EigenTesting.cmake:598 (ei_get_compilerver)"
+      - "build/_deps/eigen3-src/cmake/EigenConfigureTesting.cmake:8 (ei_set_build_string)"
+      - "build/_deps/eigen3-src/CMakeLists.txt:487 (include)"
+    directories:
+      source: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-za91xv"
+      binary: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-za91xv"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc /EHsc /wd4127 /wd4505 /wd4714"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-src/cmake"
+    buildResult:
+      variable: "_CompileResult"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-za91xv'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_baa3e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.14.40+3e7442088
+        生成启动时间为 2026/6/8 13:59:03。
+        
+        节点 1 上的项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-za91xv\\cmTC_baa3e.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-za91xv\\Debug\\”。
+          正在创建目录“cmTC_baa3e.dir\\Debug\\cmTC_baa3e.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_baa3e.dir\\Debug\\cmTC_baa3e.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_baa3e.dir\\Debug\\cmTC_baa3e.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_baa3e.dir\\Debug\\\\" /Fd"cmTC_baa3e.dir\\Debug\\vc143.pdb" /external:W1 /TP /wd4127 /wd4505 /wd4714 /errorReport:queue "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\return0.cc"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35227 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_baa3e.dir\\Debug\\\\" /Fd"cmTC_baa3e.dir\\Debug\\vc143.pdb" /external:W1 /TP /wd4127 /wd4505 /wd4714 /errorReport:queue "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\return0.cc"
+          return0.cc
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-za91xv\\Debug\\cmTC_baa3e.exe" /INCREMENTAL /ILK:"cmTC_baa3e.dir\\Debug\\cmTC_baa3e.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-za91xv/Debug/cmTC_baa3e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-za91xv/Debug/cmTC_baa3e.lib" /MACHINE:X64  /machine:x64 cmTC_baa3e.dir\\Debug\\return0.obj
+          cmTC_baa3e.vcxproj -> D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-za91xv\\Debug\\cmTC_baa3e.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_baa3e.dir\\Debug\\cmTC_baa3e.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_baa3e.dir\\Debug\\cmTC_baa3e.tlog\\cmTC_baa3e.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-za91xv\\cmTC_baa3e.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:00.80
+        
+      exitCode: 0
+    runResult:
+      variable: "_RunResult"
+      cached: true
+      stdout: |
+        19.44.35227.01
+      exitCode: 0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindCUDA.cmake:841 (find_program)"
+      - "build/_deps/eigen3-src/unsupported/test/CMakeLists.txt:293 (find_package)"
+    mode: "program"
+    variable: "CUDA_TOOLKIT_ROOT_DIR_NVCC"
+    description: "Toolkit location."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nvcc"
+      - "nvcc.exe"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "C:\\Program Files\\Microsoft MPI\\Bin"
+        - "c:\\\\Users\\\\ZhuanZ\\\\.trae-cn\\\\tools\\\\trae-gopls\\\\current"
+        - "c:\\\\Users\\\\ZhuanZ\\\\.trae-cn\\\\sdks\\\\workspaces\\\\f6030625\\\\versions\\\\node\\\\current"
+        - "c:\\\\Users\\\\ZhuanZ\\\\.trae-cn\\\\sdks\\\\versions\\\\node\\\\current"
+        - "c:\\Users\\ZhuanZ\\.trae-cn\\tools\\trae-gopls\\current"
+        - "c:\\Users\\ZhuanZ\\.trae-cn\\sdks\\workspaces\\f6030625\\versions\\node\\current"
+        - "c:\\Users\\ZhuanZ\\.trae-cn\\sdks\\versions\\node\\current"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Users\\ZhuanZ\\AppData\\Local\\nvm"
+        - "C:\\nvm4w\\nodejs"
+        - "C:\\Program Files\\Go\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\ZhuanZ\\.cargo\\bin"
+        - "C:\\Users\\ZhuanZ\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\"
+        - "C:\\Users\\ZhuanZ\\AppData\\Local\\Programs\\Python\\Python312\\"
+        - "C:\\Users\\ZhuanZ\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\ZhuanZ\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ZhuanZ\\AppData\\Local\\nvm"
+        - "C:\\nvm4w\\nodejs"
+        - "C:\\Users\\ZhuanZ\\go\\bin"
+        - "C:\\Users\\ZhuanZ\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\ZhuanZ\\AppData\\Roaming\\npm"
+        - "C:\\Users\\ZhuanZ\\.local\\bin\\"
+        - "c:\\Users\\ZhuanZ\\AppData\\Local\\Programs\\Trae CN\\resources\\app\\node_modules\\@vscode\\ripgrep\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/tokamak-mhd-sim"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/tokamak-mhd-sim"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindHDF5.cmake:409 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindHDF5.cmake:785 (_HDF5_test_regular_compiler_C)"
+      - "CMakeLists.txt:17 (find_package)"
+    directories:
+      source: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-q3ry6a"
+      binary: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-q3ry6a"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "HDF5_C_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-q3ry6a'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_eebb2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.14.40+3e7442088
+        生成启动时间为 2026/6/8 13:59:10。
+        
+        节点 1 上的项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q3ry6a\\cmTC_eebb2.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q3ry6a\\Debug\\”。
+          正在创建目录“cmTC_eebb2.dir\\Debug\\cmTC_eebb2.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_eebb2.dir\\Debug\\cmTC_eebb2.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_eebb2.dir\\Debug\\cmTC_eebb2.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_eebb2.dir\\Debug\\\\" /Fd"cmTC_eebb2.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\hdf5\\cmake_hdf5_test.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35227 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_eebb2.dir\\Debug\\\\" /Fd"cmTC_eebb2.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\hdf5\\cmake_hdf5_test.c"
+          cmake_hdf5_test.c
+        D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\hdf5\\cmake_hdf5_test.c(1,10): error C1083: 无法打开包括文件: “hdf5.h”: No such file or directory [D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q3ry6a\\cmTC_eebb2.vcxproj]
+        已完成生成项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q3ry6a\\cmTC_eebb2.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q3ry6a\\cmTC_eebb2.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\hdf5\\cmake_hdf5_test.c(1,10): error C1083: 无法打开包括文件: “hdf5.h”: No such file or directory [D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q3ry6a\\cmTC_eebb2.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.54
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindHDF5.cmake:455 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindHDF5.cmake:791 (_HDF5_test_regular_compiler_CXX)"
+      - "CMakeLists.txt:17 (find_package)"
+    directories:
+      source: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-qval5c"
+      binary: "D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-qval5c"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "HDF5_CXX_COMPILER_NO_INTERROGATE"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/SOLO-9/24-tokamak-mhd-sim/build/CMakeFiles/CMakeScratch/TryCompile-qval5c'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_df514.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        适用于 .NET Framework MSBuild 版本 17.14.40+3e7442088
+        生成启动时间为 2026/6/8 13:59:11。
+        
+        节点 1 上的项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qval5c\\cmTC_df514.vcxproj”(默认目标)。
+        PrepareForBuild:
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qval5c\\Debug\\”。
+          正在创建目录“cmTC_df514.dir\\Debug\\cmTC_df514.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_df514.dir\\Debug\\cmTC_df514.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_df514.dir\\Debug\\cmTC_df514.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_df514.dir\\Debug\\\\" /Fd"cmTC_df514.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\hdf5\\cmake_hdf5_test.cxx"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.44.35227 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_df514.dir\\Debug\\\\" /Fd"cmTC_df514.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\hdf5\\cmake_hdf5_test.cxx"
+          cmake_hdf5_test.cxx
+        D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\hdf5\\cmake_hdf5_test.cxx(1,10): error C1083: 无法打开包括文件: “H5Cpp.h”: No such file or directory [D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qval5c\\cmTC_df514.vcxproj]
+        已完成生成项目“D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qval5c\\cmTC_df514.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qval5c\\cmTC_df514.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\hdf5\\cmake_hdf5_test.cxx(1,10): error C1083: 无法打开包括文件: “H5Cpp.h”: No such file or directory [D:\\SOLO-9\\24-tokamak-mhd-sim\\build\\CMakeFiles\\CMakeScratch\\TryCompile-qval5c\\cmTC_df514.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:00.47
+        
+      exitCode: 1
+...

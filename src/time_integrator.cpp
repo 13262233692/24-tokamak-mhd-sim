@@ -11,9 +11,10 @@ namespace mhd {
 
 TimeIntegrator::TimeIntegrator(const ToroidalGrid& grid, const MPIDomain& domain,
                                MHDEquations& equations, DistributedSolver& solver,
-                               HDF5Writer& writer, const Config& cfg)
+                               DivergenceCleaner& cleaner, HDF5Writer& writer,
+                               const Config& cfg)
     : grid_(grid), domain_(domain), equations_(equations),
-      solver_(solver), writer_(writer), cfg_(cfg) {}
+      solver_(solver), cleaner_(cleaner), writer_(writer), cfg_(cfg) {}
 
 void TimeIntegrator::initializeState(std::vector<double>& U) {
     int ntheta = grid_.ntheta();
@@ -127,6 +128,11 @@ void TimeIntegrator::implicitStep(std::vector<double>& U, double dt) {
     for (int i = 0; i < n; ++i) {
         U[ghost_dof + i] += deltaU[i];
     }
+
+    applyBoundaryConditions(U);
+    domain_.exchangeGhostCellsMulti(U);
+
+    cleaner_.clean(U);
 
     applyBoundaryConditions(U);
     domain_.exchangeGhostCellsMulti(U);

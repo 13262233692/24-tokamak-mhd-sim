@@ -3,6 +3,7 @@
 #include "mpi_domain.h"
 #include "mhd_equations.h"
 #include "sparse_solver.h"
+#include "divergence_cleaner.h"
 #include "hdf5_writer.h"
 #include "time_integrator.h"
 #include <mpi.h>
@@ -48,8 +49,9 @@ int main(int argc, char** argv) {
     MPIDomain domain(MPI_COMM_WORLD, config.Nr, config.Ntheta);
     MHDEquations equations(grid, domain, config);
     DistributedSolver solver(domain, config);
+    DivergenceCleaner cleaner(grid, domain, solver);
     HDF5Writer writer(config.output_prefix, grid, domain);
-    TimeIntegrator time_integrator(grid, domain, equations, solver, writer, config);
+    TimeIntegrator time_integrator(grid, domain, equations, solver, cleaner, writer, config);
 
     time_integrator.run();
 
