@@ -1,0 +1,3010 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{6DEE1239-2173-380D-BF67-929B48CB69DF}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>BuildOfficial</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\test\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-src/test/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/SOLO-9/24-tokamak-mhd-sim -BD:/SOLO-9/24-tokamak-mhd-sim/build --check-stamp-file D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-build/test/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckFortranFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLanguage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckStructHasMember.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindBoost.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindQt4.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\MacroAddFileDependencies.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\EigenSmokeTestList.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindBLAS.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindCHOLMOD.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindHWLOC.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindKLU.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindLAPACK.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindPASTIX.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindSPQR.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindSuperLU.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindUMFPACK.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-src/test/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/SOLO-9/24-tokamak-mhd-sim -BD:/SOLO-9/24-tokamak-mhd-sim/build --check-stamp-file D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-build/test/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckFortranFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLanguage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckStructHasMember.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindBoost.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindQt4.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\MacroAddFileDependencies.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\EigenSmokeTestList.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindBLAS.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindCHOLMOD.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindHWLOC.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindKLU.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindLAPACK.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindPASTIX.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindSPQR.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindSuperLU.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindUMFPACK.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-src/test/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/SOLO-9/24-tokamak-mhd-sim -BD:/SOLO-9/24-tokamak-mhd-sim/build --check-stamp-file D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-build/test/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckFortranFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLanguage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckStructHasMember.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindBoost.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindQt4.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\MacroAddFileDependencies.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\EigenSmokeTestList.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindBLAS.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindCHOLMOD.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindHWLOC.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindKLU.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindLAPACK.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindPASTIX.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindSPQR.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindSuperLU.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindUMFPACK.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-src/test/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/SOLO-9/24-tokamak-mhd-sim -BD:/SOLO-9/24-tokamak-mhd-sim/build --check-stamp-file D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-build/test/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCXXSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckFortranFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckFunctionExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLanguage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckStructHasMember.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindBoost.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindQt4.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\MacroAddFileDependencies.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\EigenSmokeTestList.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindBLAS.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindCHOLMOD.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindHWLOC.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindKLU.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindLAPACK.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindPASTIX.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindSPQR.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindSuperLU.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindUMFPACK.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\ZERO_CHECK.vcxproj">
+      <Project>{F16F5FA5-D5F2-3F64-84E1-78F160C5465B}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_1.vcxproj">
+      <Project>{77F5ED36-71A4-38C3-B0DF-C07DE0471F7C}</Project>
+      <Name>adjoint_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_10.vcxproj">
+      <Project>{7D5E2598-970F-3842-8D6E-6E7E2FA2D5EE}</Project>
+      <Name>adjoint_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_11.vcxproj">
+      <Project>{677E9D88-2AC0-35F6-A803-7F3B1938C169}</Project>
+      <Name>adjoint_11</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_12.vcxproj">
+      <Project>{42DD2E7B-DBEF-34B0-933F-EDED23815BA2}</Project>
+      <Name>adjoint_12</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_13.vcxproj">
+      <Project>{AFE4FD4A-7810-3012-AF1C-FCD80B0E5BDF}</Project>
+      <Name>adjoint_13</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_2.vcxproj">
+      <Project>{7E4505AD-B7F7-3A8B-B3EE-508B5D1984DF}</Project>
+      <Name>adjoint_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_3.vcxproj">
+      <Project>{9D248B27-AFB4-353A-80AC-E642ADCD239B}</Project>
+      <Name>adjoint_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_4.vcxproj">
+      <Project>{FC95C3AE-7887-3681-A1C5-673BA51F52D1}</Project>
+      <Name>adjoint_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_5.vcxproj">
+      <Project>{EE1AD013-7956-3F85-8513-3EBB4A53A3BE}</Project>
+      <Name>adjoint_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_6.vcxproj">
+      <Project>{0BC57240-7008-330C-B93E-A8FBB14EB563}</Project>
+      <Name>adjoint_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_7.vcxproj">
+      <Project>{BE24404B-71C7-34AF-A34C-3F4C26B801A5}</Project>
+      <Name>adjoint_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_8.vcxproj">
+      <Project>{2D661853-77A4-3181-BC9A-7FD389FBDCA4}</Project>
+      <Name>adjoint_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\adjoint_9.vcxproj">
+      <Project>{EBA93A2E-232A-392D-AB9C-F0EA61D21E27}</Project>
+      <Name>adjoint_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_cwise_1.vcxproj">
+      <Project>{D50C0D81-E4EB-3F93-B805-F5CCD88F1C6B}</Project>
+      <Name>array_cwise_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_cwise_2.vcxproj">
+      <Project>{0A3A5159-87B8-3D3C-A899-8188935E221D}</Project>
+      <Name>array_cwise_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_cwise_3.vcxproj">
+      <Project>{CBB6F61E-609A-3E69-BB0E-3E8BF36B09E4}</Project>
+      <Name>array_cwise_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_cwise_4.vcxproj">
+      <Project>{6CD029CD-88A6-3BDF-BFA7-A86364C9B642}</Project>
+      <Name>array_cwise_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_cwise_5.vcxproj">
+      <Project>{9AE85626-8F67-30B8-893E-F971670539EA}</Project>
+      <Name>array_cwise_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_cwise_6.vcxproj">
+      <Project>{CDFAABC0-3D79-36EE-82A5-2F7EEB746D21}</Project>
+      <Name>array_cwise_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_cwise_7.vcxproj">
+      <Project>{CB2E4392-0770-3819-A6F6-1346B4C23CEB}</Project>
+      <Name>array_cwise_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_cwise_8.vcxproj">
+      <Project>{2151F8F1-6B06-3BE2-B325-E3EEA6B4D222}</Project>
+      <Name>array_cwise_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_for_matrix_1.vcxproj">
+      <Project>{95E4D2F3-0612-3D89-AC48-1DFB6AF27D36}</Project>
+      <Name>array_for_matrix_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_for_matrix_2.vcxproj">
+      <Project>{DDE5B1C8-5672-3C2A-A769-89E6E4DCE4BC}</Project>
+      <Name>array_for_matrix_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_for_matrix_3.vcxproj">
+      <Project>{0E60E14C-9A1F-34DB-9021-09531A3CB2E0}</Project>
+      <Name>array_for_matrix_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_for_matrix_4.vcxproj">
+      <Project>{0FFAE0C5-03A9-36AE-A3BB-AB69327A06EE}</Project>
+      <Name>array_for_matrix_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_for_matrix_5.vcxproj">
+      <Project>{7291B72B-31AD-3062-8410-305D05D6B126}</Project>
+      <Name>array_for_matrix_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_for_matrix_6.vcxproj">
+      <Project>{92539DEE-80D0-3E05-9DA8-8F8C01377A3D}</Project>
+      <Name>array_for_matrix_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_for_matrix_7.vcxproj">
+      <Project>{6FC9232B-027F-3F2E-8466-7D1B9991D035}</Project>
+      <Name>array_for_matrix_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_for_matrix_8.vcxproj">
+      <Project>{4D332CB1-3AB7-3AF6-ABBE-000391F808EE}</Project>
+      <Name>array_for_matrix_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_of_string.vcxproj">
+      <Project>{1A095B39-0D15-3EDC-8B34-DE47482B3BC1}</Project>
+      <Name>array_of_string</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_replicate_1.vcxproj">
+      <Project>{CE88F144-EA80-323B-872F-3E7AFA051D88}</Project>
+      <Name>array_replicate_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_replicate_2.vcxproj">
+      <Project>{98140F34-32D8-34F3-A318-727157A47CED}</Project>
+      <Name>array_replicate_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_replicate_3.vcxproj">
+      <Project>{CBC3199A-3609-32F2-ADF1-5C2126B10300}</Project>
+      <Name>array_replicate_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_replicate_4.vcxproj">
+      <Project>{E4678530-1637-3AC8-BB5D-D8F083A434AE}</Project>
+      <Name>array_replicate_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_replicate_5.vcxproj">
+      <Project>{EE264AB6-516A-3331-9742-48EBDC0E02CC}</Project>
+      <Name>array_replicate_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_replicate_6.vcxproj">
+      <Project>{8879BAE4-0AF6-36E8-908A-55CD22D31A5C}</Project>
+      <Name>array_replicate_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_reverse_1.vcxproj">
+      <Project>{94A4D8A8-C248-39CF-AE53-F1159BE6E6C5}</Project>
+      <Name>array_reverse_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_reverse_2.vcxproj">
+      <Project>{AFCD77D9-D505-3FC7-94AA-F04B1BC6A97C}</Project>
+      <Name>array_reverse_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_reverse_3.vcxproj">
+      <Project>{71670187-44B2-3B7E-A16A-6DE10715CD32}</Project>
+      <Name>array_reverse_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_reverse_4.vcxproj">
+      <Project>{D8A8A477-2B97-3FFD-8C31-144E65F72870}</Project>
+      <Name>array_reverse_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_reverse_5.vcxproj">
+      <Project>{6F5CC496-18CA-36EB-A87E-9D8730FBCE10}</Project>
+      <Name>array_reverse_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_reverse_6.vcxproj">
+      <Project>{0ADDE63B-4996-30E0-BDB3-338EB9E74A10}</Project>
+      <Name>array_reverse_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_reverse_7.vcxproj">
+      <Project>{6DC7AEC5-BFE7-3C56-9459-4277061B54EE}</Project>
+      <Name>array_reverse_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_reverse_8.vcxproj">
+      <Project>{72A10B22-0DEE-36C0-8E08-68FB95FDD327}</Project>
+      <Name>array_reverse_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\array_reverse_9.vcxproj">
+      <Project>{2DBAE3E0-61D5-33FE-93F5-D7AEC9481F72}</Project>
+      <Name>array_reverse_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bandmatrix.vcxproj">
+      <Project>{8A9E665E-19FA-39AB-A26A-5C45103AD54C}</Project>
+      <Name>bandmatrix</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\basicstuff_1.vcxproj">
+      <Project>{BFED5A2C-63DB-3505-BC08-9D7DAF39B10E}</Project>
+      <Name>basicstuff_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\basicstuff_2.vcxproj">
+      <Project>{83618C1F-63F7-348C-9A73-4FB65E41F71F}</Project>
+      <Name>basicstuff_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\basicstuff_3.vcxproj">
+      <Project>{4AE6AD32-FAF5-37F4-AB0F-15EE2F93EFCC}</Project>
+      <Name>basicstuff_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\basicstuff_4.vcxproj">
+      <Project>{A3025DCA-8F70-342B-A973-CE11F26791E8}</Project>
+      <Name>basicstuff_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\basicstuff_5.vcxproj">
+      <Project>{3E35CC13-02ED-39AE-AF9E-BD92ED325942}</Project>
+      <Name>basicstuff_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\basicstuff_6.vcxproj">
+      <Project>{6DDE500D-CABC-37A2-93BA-58E112D067D6}</Project>
+      <Name>basicstuff_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\basicstuff_7.vcxproj">
+      <Project>{7AA03578-F474-304F-A39B-7479FAE3AA12}</Project>
+      <Name>basicstuff_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\basicstuff_8.vcxproj">
+      <Project>{8CA94EDE-1D99-37BD-BD62-779392172E6A}</Project>
+      <Name>basicstuff_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bdcsvd_1.vcxproj">
+      <Project>{49F598E2-B9F1-36A1-8F57-25F2C25E0A6F}</Project>
+      <Name>bdcsvd_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bdcsvd_10.vcxproj">
+      <Project>{A3A9EA70-491A-37AB-83D8-E6CC2876886F}</Project>
+      <Name>bdcsvd_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bdcsvd_101.vcxproj">
+      <Project>{73870996-E978-330D-A00B-C506A4D8BFB3}</Project>
+      <Name>bdcsvd_101</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bdcsvd_102.vcxproj">
+      <Project>{84297892-1430-3EFF-8F6D-20DD481181A2}</Project>
+      <Name>bdcsvd_102</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bdcsvd_2.vcxproj">
+      <Project>{921F7CE6-7BB5-358C-BBE5-B2EB1ED9D00D}</Project>
+      <Name>bdcsvd_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bdcsvd_3.vcxproj">
+      <Project>{CB5A88A5-5674-3B35-9870-8740171B46F4}</Project>
+      <Name>bdcsvd_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bdcsvd_4.vcxproj">
+      <Project>{47F74BA1-52A7-3C34-AC5D-5A81B6E16A44}</Project>
+      <Name>bdcsvd_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bdcsvd_5.vcxproj">
+      <Project>{4F223210-FF3D-33C9-8E62-5642925AC2D1}</Project>
+      <Name>bdcsvd_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bdcsvd_6.vcxproj">
+      <Project>{5E5335E2-0DE3-3D3B-8E96-C6CE512F7C8C}</Project>
+      <Name>bdcsvd_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bdcsvd_7.vcxproj">
+      <Project>{AD1DBE0D-AFDF-3F97-9141-C158BC536C09}</Project>
+      <Name>bdcsvd_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bdcsvd_8.vcxproj">
+      <Project>{3B208332-5381-3928-8D07-7F854E8A0623}</Project>
+      <Name>bdcsvd_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bdcsvd_9.vcxproj">
+      <Project>{904B2444-6B4D-397D-8441-AB9AD69BB7E3}</Project>
+      <Name>bdcsvd_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bfloat16_float.vcxproj">
+      <Project>{F20D7842-0A85-3FFB-90B4-4F6A37214A96}</Project>
+      <Name>bfloat16_float</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bicgstab_1.vcxproj">
+      <Project>{561EE255-C756-3C2F-97EA-28B06BF6DAAE}</Project>
+      <Name>bicgstab_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bicgstab_2.vcxproj">
+      <Project>{1699B573-4D0C-3CBB-A086-38CD1FF28BE5}</Project>
+      <Name>bicgstab_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\bicgstab_3.vcxproj">
+      <Project>{DEE3A7EB-9BC9-34F3-A1CF-3A551A9377AE}</Project>
+      <Name>bicgstab_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\blasutil_1.vcxproj">
+      <Project>{F399F2EE-F408-3EE4-B47B-D18AF2BCCC11}</Project>
+      <Name>blasutil_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\blasutil_2.vcxproj">
+      <Project>{48CA353D-E1C9-346D-874B-AE0CF64B19DA}</Project>
+      <Name>blasutil_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\blasutil_3.vcxproj">
+      <Project>{A44195E4-C0D2-33D2-9768-215E7C2D65D2}</Project>
+      <Name>blasutil_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\blasutil_4.vcxproj">
+      <Project>{FC094EA4-D389-364F-8B86-D4F06312611A}</Project>
+      <Name>blasutil_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\blasutil_5.vcxproj">
+      <Project>{056C9757-3DB9-3114-9D52-7F7FFFCE7110}</Project>
+      <Name>blasutil_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\blasutil_6.vcxproj">
+      <Project>{ADDDFC07-B637-3818-BCD3-D0B46FF7FA65}</Project>
+      <Name>blasutil_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\blasutil_7.vcxproj">
+      <Project>{CF6F692C-EFC5-3C68-8C2F-4009FAC22936}</Project>
+      <Name>blasutil_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\blasutil_8.vcxproj">
+      <Project>{FEF32EF8-4F37-31D8-8BE9-B57B71149635}</Project>
+      <Name>blasutil_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\block_1.vcxproj">
+      <Project>{0CEE8606-5749-3FB3-B52B-2FFC7877C702}</Project>
+      <Name>block_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\block_2.vcxproj">
+      <Project>{9C5BA492-B45E-37EF-A3EA-F16D5184EE13}</Project>
+      <Name>block_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\block_3.vcxproj">
+      <Project>{435E39AA-19B1-3CDD-BAE5-FAE4C1E18EBF}</Project>
+      <Name>block_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\block_4.vcxproj">
+      <Project>{0E1C13CA-185C-33B0-8B7A-D87398078612}</Project>
+      <Name>block_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\block_5.vcxproj">
+      <Project>{1EC76439-184A-3282-81AF-1B482A17F324}</Project>
+      <Name>block_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\block_6.vcxproj">
+      <Project>{43B14287-2395-340A-98F8-73400224B1C6}</Project>
+      <Name>block_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\block_7.vcxproj">
+      <Project>{778EF7FC-D7D1-3375-96BD-7A1569E043BC}</Project>
+      <Name>block_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\block_8.vcxproj">
+      <Project>{5364831C-B74B-3E85-88E2-7477293793B1}</Project>
+      <Name>block_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\cholesky_1.vcxproj">
+      <Project>{F1D347C3-84AC-3BC0-A835-29E6A2EEB59F}</Project>
+      <Name>cholesky_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\cholesky_2.vcxproj">
+      <Project>{ADFF38CB-47FE-3631-B0A1-3DF6F76199CA}</Project>
+      <Name>cholesky_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\cholesky_3.vcxproj">
+      <Project>{1002265D-7838-3D4E-8FE6-95290388C121}</Project>
+      <Name>cholesky_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\cholesky_4.vcxproj">
+      <Project>{2541D6A6-562A-33A8-896B-9195425B0AF8}</Project>
+      <Name>cholesky_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\cholesky_5.vcxproj">
+      <Project>{DA5CCEB7-7BCB-364E-8ED5-D62BF73AE7F2}</Project>
+      <Name>cholesky_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\cholesky_6.vcxproj">
+      <Project>{E2BE1939-4584-343E-ACC6-7A2A560C1B62}</Project>
+      <Name>cholesky_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\cholesky_7.vcxproj">
+      <Project>{1735DC74-902C-316C-B80D-82C3A683B05A}</Project>
+      <Name>cholesky_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\cholesky_8.vcxproj">
+      <Project>{3D0F3B39-D830-33AA-94CD-263006874543}</Project>
+      <Name>cholesky_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\cholesky_9.vcxproj">
+      <Project>{23DDA11B-96D6-39E4-B06A-8D14E4DB1F43}</Project>
+      <Name>cholesky_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\commainitializer_1.vcxproj">
+      <Project>{21B5A142-BC61-34C8-B71A-DFD5D7272C36}</Project>
+      <Name>commainitializer_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\commainitializer_2.vcxproj">
+      <Project>{9E9112BD-C564-367E-AF0A-93F0A49528BC}</Project>
+      <Name>commainitializer_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\conjugate_gradient_1.vcxproj">
+      <Project>{4D00E02D-F9C9-3DC2-9CB1-570AE0EE6B13}</Project>
+      <Name>conjugate_gradient_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\conjugate_gradient_2.vcxproj">
+      <Project>{073B779A-1762-350A-87D7-B19DE3B2B8D5}</Project>
+      <Name>conjugate_gradient_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\conjugate_gradient_3.vcxproj">
+      <Project>{4059197F-F4AE-3918-BF0E-66F79A13D499}</Project>
+      <Name>conjugate_gradient_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\conservative_resize_1.vcxproj">
+      <Project>{B906A0BE-8EB3-31D2-9204-8EE0EA92682E}</Project>
+      <Name>conservative_resize_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\conservative_resize_2.vcxproj">
+      <Project>{63B25C86-BB70-38BF-AD5D-69363C7A8A47}</Project>
+      <Name>conservative_resize_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\conservative_resize_3.vcxproj">
+      <Project>{CEDA557E-D0CD-3391-8889-AC0846059155}</Project>
+      <Name>conservative_resize_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\conservative_resize_4.vcxproj">
+      <Project>{9B91C5CF-F954-3941-8116-5B9E836EB989}</Project>
+      <Name>conservative_resize_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\conservative_resize_5.vcxproj">
+      <Project>{AE7E0493-9875-3E52-AAC6-D6E51DADBBF6}</Project>
+      <Name>conservative_resize_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\conservative_resize_6.vcxproj">
+      <Project>{75C1CD98-F1F6-3963-9A54-915BAE8C58E3}</Project>
+      <Name>conservative_resize_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\constructor_1.vcxproj">
+      <Project>{48E07573-6368-3ADE-91DB-430BA29AE3A5}</Project>
+      <Name>constructor_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\corners_1.vcxproj">
+      <Project>{D2E9F0C6-03CC-3E91-BEB8-CD5EBEC821BA}</Project>
+      <Name>corners_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\corners_2.vcxproj">
+      <Project>{9E287609-3253-3D85-AC2B-F4E511E5E2BA}</Project>
+      <Name>corners_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\corners_3.vcxproj">
+      <Project>{D17564F6-4BF5-3A88-BE21-8525470AB728}</Project>
+      <Name>corners_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\corners_4.vcxproj">
+      <Project>{F7EBFA27-F827-329D-AD71-377849526621}</Project>
+      <Name>corners_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\corners_5.vcxproj">
+      <Project>{439F3046-E629-31EA-BBDD-25A40E1673E7}</Project>
+      <Name>corners_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\ctorleak.vcxproj">
+      <Project>{EEF09462-FB10-3F62-B84B-01CFA3F70EB6}</Project>
+      <Name>ctorleak</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\dense_storage.vcxproj">
+      <Project>{E811F793-96A2-3D9E-B063-859E197C8E95}</Project>
+      <Name>dense_storage</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\determinant_1.vcxproj">
+      <Project>{0C46D47B-68C5-3904-9AE7-AFDAA68C0520}</Project>
+      <Name>determinant_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\determinant_2.vcxproj">
+      <Project>{3B8D6A1F-50F1-32A4-A757-B84740521861}</Project>
+      <Name>determinant_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\determinant_3.vcxproj">
+      <Project>{05D383EA-C574-35C9-A327-19E31FE416CC}</Project>
+      <Name>determinant_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\determinant_4.vcxproj">
+      <Project>{CE9B0493-C8ED-3283-BEF0-4D8CE83F7451}</Project>
+      <Name>determinant_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\determinant_5.vcxproj">
+      <Project>{19FE5A60-9D5C-39FC-8136-738F89394615}</Project>
+      <Name>determinant_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\determinant_6.vcxproj">
+      <Project>{9AE897C6-8A4D-3606-80FC-7A12363208B3}</Project>
+      <Name>determinant_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\diagonal_1.vcxproj">
+      <Project>{D14B7EE3-8D99-309F-8222-DA109CFADDAF}</Project>
+      <Name>diagonal_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\diagonal_2.vcxproj">
+      <Project>{DD073B57-06D7-35E5-911F-017D215F33B6}</Project>
+      <Name>diagonal_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\diagonalmatrices_1.vcxproj">
+      <Project>{6B9C65EA-2782-38CD-82F5-F4770FEBB9A5}</Project>
+      <Name>diagonalmatrices_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\diagonalmatrices_10.vcxproj">
+      <Project>{84E6729B-9B02-3339-BAA2-A3D3BB419BBA}</Project>
+      <Name>diagonalmatrices_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\diagonalmatrices_2.vcxproj">
+      <Project>{C6C6ABF2-A299-39B3-B1FF-FBB09E7713E1}</Project>
+      <Name>diagonalmatrices_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\diagonalmatrices_3.vcxproj">
+      <Project>{5F0F79E4-0C9E-373D-BD2D-B1059853D01E}</Project>
+      <Name>diagonalmatrices_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\diagonalmatrices_4.vcxproj">
+      <Project>{B6962C52-2C72-34EE-8E06-8057A8D7DD08}</Project>
+      <Name>diagonalmatrices_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\diagonalmatrices_5.vcxproj">
+      <Project>{E0494212-D9EB-3FA8-9BF5-43E8D018DF0C}</Project>
+      <Name>diagonalmatrices_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\diagonalmatrices_6.vcxproj">
+      <Project>{0696A1C2-B446-38F0-A7B5-10F30841C583}</Project>
+      <Name>diagonalmatrices_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\diagonalmatrices_7.vcxproj">
+      <Project>{D44D8DC9-5043-3E54-AECC-95D6AA00CD60}</Project>
+      <Name>diagonalmatrices_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\diagonalmatrices_8.vcxproj">
+      <Project>{0E018128-1A14-3084-8723-4D6D5B086E7E}</Project>
+      <Name>diagonalmatrices_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\diagonalmatrices_9.vcxproj">
+      <Project>{01163565-DB34-38D2-A61B-4225E972EA36}</Project>
+      <Name>diagonalmatrices_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\dontalign_1.vcxproj">
+      <Project>{493D17E6-6E1A-39A0-9231-BE3CD21AF8CB}</Project>
+      <Name>dontalign_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\dontalign_2.vcxproj">
+      <Project>{D4D04C9A-68DC-3FC8-A27A-E1AC2738E4B4}</Project>
+      <Name>dontalign_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\dontalign_3.vcxproj">
+      <Project>{5DD23DC4-023C-3DF1-AE1D-0980584BE539}</Project>
+      <Name>dontalign_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\dontalign_4.vcxproj">
+      <Project>{80B596BE-786D-3531-A9BD-AF4CC51D6266}</Project>
+      <Name>dontalign_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\dontalign_5.vcxproj">
+      <Project>{05AAFC5D-A1FB-3FB9-87AB-6F93E2423B1B}</Project>
+      <Name>dontalign_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\dontalign_6.vcxproj">
+      <Project>{5EFE7854-37E6-3D42-8171-4C401088F368}</Project>
+      <Name>dontalign_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\dontalign_7.vcxproj">
+      <Project>{D1B815E5-DABD-3D93-9173-A1397D9049C4}</Project>
+      <Name>dontalign_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\dontalign_8.vcxproj">
+      <Project>{4053AE76-3B44-3FC4-B3EA-29DCCAB00924}</Project>
+      <Name>dontalign_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\dynalloc.vcxproj">
+      <Project>{035992CD-27FE-34C0-8479-8CF432A3CFF8}</Project>
+      <Name>dynalloc</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_complex_1.vcxproj">
+      <Project>{A70046A9-C516-3C57-931E-D9DA091ADB9E}</Project>
+      <Name>eigensolver_complex_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_complex_2.vcxproj">
+      <Project>{26303E39-58B9-3794-B503-1332D536E04E}</Project>
+      <Name>eigensolver_complex_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_complex_3.vcxproj">
+      <Project>{59178CD1-14FB-3528-8083-52469012B7BE}</Project>
+      <Name>eigensolver_complex_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_complex_4.vcxproj">
+      <Project>{C4824A5C-FC36-3D9C-83AF-998956A74C12}</Project>
+      <Name>eigensolver_complex_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_complex_5.vcxproj">
+      <Project>{35AB1D5C-D127-3EE2-B214-386719D87F46}</Project>
+      <Name>eigensolver_complex_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_generalized_real_1.vcxproj">
+      <Project>{B90BE29C-4C26-3290-9402-33E15245CBE2}</Project>
+      <Name>eigensolver_generalized_real_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_generalized_real_2.vcxproj">
+      <Project>{0A81852E-D23A-3C6B-A613-6D6B5628FB98}</Project>
+      <Name>eigensolver_generalized_real_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_generalized_real_3.vcxproj">
+      <Project>{F415C782-FB27-3FD8-AB59-CABACD730E13}</Project>
+      <Name>eigensolver_generalized_real_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_generalized_real_4.vcxproj">
+      <Project>{7DA393D9-3C52-35A2-8B44-8E1F5139FFE5}</Project>
+      <Name>eigensolver_generalized_real_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_generic_1.vcxproj">
+      <Project>{68464E2D-1688-3A61-9997-6557FF5FDD61}</Project>
+      <Name>eigensolver_generic_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_generic_2.vcxproj">
+      <Project>{C46AA708-BC6E-3B10-833C-6267178217C0}</Project>
+      <Name>eigensolver_generic_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_generic_3.vcxproj">
+      <Project>{2430552D-FD3A-352D-AD17-8B50CC5F3E1E}</Project>
+      <Name>eigensolver_generic_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_generic_4.vcxproj">
+      <Project>{03DF641B-680C-309D-B656-6E138C4139B3}</Project>
+      <Name>eigensolver_generic_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_generic_5.vcxproj">
+      <Project>{8627EEDA-7AB1-3B36-9EA3-04233F7ACCFC}</Project>
+      <Name>eigensolver_generic_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_selfadjoint_1.vcxproj">
+      <Project>{8360B3E1-D4A9-36B1-9B07-2421FD975493}</Project>
+      <Name>eigensolver_selfadjoint_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_selfadjoint_12.vcxproj">
+      <Project>{584D1D57-E5B4-3599-8A5E-EEB1B85FC8F5}</Project>
+      <Name>eigensolver_selfadjoint_12</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_selfadjoint_13.vcxproj">
+      <Project>{C7726FE4-E590-3921-95A5-74DFB067987A}</Project>
+      <Name>eigensolver_selfadjoint_13</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_selfadjoint_2.vcxproj">
+      <Project>{9C76478A-B2B3-34B1-9020-A30C94571BD0}</Project>
+      <Name>eigensolver_selfadjoint_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_selfadjoint_3.vcxproj">
+      <Project>{F64F70A8-F7C7-3863-9B0A-42A004D0C72B}</Project>
+      <Name>eigensolver_selfadjoint_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_selfadjoint_4.vcxproj">
+      <Project>{800695C9-303E-36D6-8AB3-3624F1020CB9}</Project>
+      <Name>eigensolver_selfadjoint_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_selfadjoint_5.vcxproj">
+      <Project>{F50BAA79-8652-3754-9E5B-CC64CE082A11}</Project>
+      <Name>eigensolver_selfadjoint_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_selfadjoint_6.vcxproj">
+      <Project>{475FA57D-961A-3469-8753-1885271132F4}</Project>
+      <Name>eigensolver_selfadjoint_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_selfadjoint_7.vcxproj">
+      <Project>{FA25D0AD-1739-37BD-998F-A3E68F3920C5}</Project>
+      <Name>eigensolver_selfadjoint_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_selfadjoint_8.vcxproj">
+      <Project>{1BF3F6C5-D435-3F85-A488-76C4ECAAF43D}</Project>
+      <Name>eigensolver_selfadjoint_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\eigensolver_selfadjoint_9.vcxproj">
+      <Project>{D72319E9-E170-33D0-8B17-6CD87631ECB8}</Project>
+      <Name>eigensolver_selfadjoint_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\evaluators.vcxproj">
+      <Project>{9918192F-72D3-3CE2-AA72-E0B1E053D917}</Project>
+      <Name>evaluators</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\exceptions.vcxproj">
+      <Project>{21B95574-7B5A-389D-9BE4-FEF45E355AA0}</Project>
+      <Name>exceptions</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\fastmath.vcxproj">
+      <Project>{E646A608-6631-3009-94B9-09F2B37B215C}</Project>
+      <Name>fastmath</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\first_aligned.vcxproj">
+      <Project>{D523FAE3-A10C-355A-8B04-71E311D36344}</Project>
+      <Name>first_aligned</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_1.vcxproj">
+      <Project>{DB5B660C-0DB8-35A5-BFD4-0F9A0259DFB0}</Project>
+      <Name>geo_alignedbox_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_10.vcxproj">
+      <Project>{0C829234-D6B3-3BD7-9290-29C35360DFF9}</Project>
+      <Name>geo_alignedbox_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_11.vcxproj">
+      <Project>{3B5784E7-B790-35C6-A677-97270710274A}</Project>
+      <Name>geo_alignedbox_11</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_12.vcxproj">
+      <Project>{219313BD-DA64-3B2C-8FEA-18C4C9BC7358}</Project>
+      <Name>geo_alignedbox_12</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_13.vcxproj">
+      <Project>{511D5C7F-EB3C-3B69-9F0F-47C2E887165F}</Project>
+      <Name>geo_alignedbox_13</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_14.vcxproj">
+      <Project>{7AD7C478-7588-3EA6-BF5E-DB2F24447280}</Project>
+      <Name>geo_alignedbox_14</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_2.vcxproj">
+      <Project>{B0AE6017-0A83-3367-8D21-91DBDF495F46}</Project>
+      <Name>geo_alignedbox_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_3.vcxproj">
+      <Project>{56360D6B-44C7-380A-BF3C-58CB2BEA47AE}</Project>
+      <Name>geo_alignedbox_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_4.vcxproj">
+      <Project>{E71F08C6-C74F-3A5E-B116-8B2A29BC3BF6}</Project>
+      <Name>geo_alignedbox_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_5.vcxproj">
+      <Project>{2024B2F0-1FDE-3830-8015-653F95220C4E}</Project>
+      <Name>geo_alignedbox_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_6.vcxproj">
+      <Project>{2B52AAE5-584D-30B5-8B5E-988C70C90041}</Project>
+      <Name>geo_alignedbox_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_7.vcxproj">
+      <Project>{F40808CC-9E5C-3391-A466-260B9C53DE00}</Project>
+      <Name>geo_alignedbox_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_8.vcxproj">
+      <Project>{081E0B21-E217-3444-A4FB-964E65262B95}</Project>
+      <Name>geo_alignedbox_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_alignedbox_9.vcxproj">
+      <Project>{C6D48AA4-2ABC-38AD-B69C-1213E50E1B8D}</Project>
+      <Name>geo_alignedbox_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_eulerangles_1.vcxproj">
+      <Project>{46DC038D-0B1A-30B8-AF7D-6BF628177159}</Project>
+      <Name>geo_eulerangles_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_eulerangles_2.vcxproj">
+      <Project>{5212CFDA-73F9-3875-97F3-C695DCC91459}</Project>
+      <Name>geo_eulerangles_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_homogeneous_1.vcxproj">
+      <Project>{6A6C653D-7860-3E1F-A04F-416A84C5248C}</Project>
+      <Name>geo_homogeneous_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_homogeneous_2.vcxproj">
+      <Project>{8505317F-9503-3DB0-A51B-6BC58021A731}</Project>
+      <Name>geo_homogeneous_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_homogeneous_3.vcxproj">
+      <Project>{E04E5B83-18F6-3D13-9AE3-F74319A44669}</Project>
+      <Name>geo_homogeneous_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_hyperplane_1.vcxproj">
+      <Project>{C686F592-8418-32DF-9D0E-5A098CF55042}</Project>
+      <Name>geo_hyperplane_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_hyperplane_2.vcxproj">
+      <Project>{A82B2926-A0E7-3CFD-ACD9-1C26BE5F2EEC}</Project>
+      <Name>geo_hyperplane_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_hyperplane_3.vcxproj">
+      <Project>{8F328ADE-349F-3D54-8982-E4FC13C83E00}</Project>
+      <Name>geo_hyperplane_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_hyperplane_4.vcxproj">
+      <Project>{70867B45-8D3D-3C86-A1B2-C82A423BA9E2}</Project>
+      <Name>geo_hyperplane_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_hyperplane_5.vcxproj">
+      <Project>{35F85688-3120-3578-BF60-8AC3827D5716}</Project>
+      <Name>geo_hyperplane_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_orthomethods_1.vcxproj">
+      <Project>{D86D4BFD-CEAE-3293-9645-58EF23D1CE7E}</Project>
+      <Name>geo_orthomethods_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_orthomethods_2.vcxproj">
+      <Project>{9C5064F4-C139-33BA-869E-BA3D22E85BFB}</Project>
+      <Name>geo_orthomethods_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_orthomethods_3.vcxproj">
+      <Project>{180910D3-CA86-3C53-B635-CD4565C334FA}</Project>
+      <Name>geo_orthomethods_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_orthomethods_4.vcxproj">
+      <Project>{B8026612-0432-3C44-9034-3AA2C27DEC17}</Project>
+      <Name>geo_orthomethods_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_orthomethods_5.vcxproj">
+      <Project>{A49D4276-BA3F-3877-8B2E-B5D091252D57}</Project>
+      <Name>geo_orthomethods_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_orthomethods_6.vcxproj">
+      <Project>{C4BC4075-BA47-33A7-BD3A-0314E0284101}</Project>
+      <Name>geo_orthomethods_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_parametrizedline_1.vcxproj">
+      <Project>{86CBC51E-6487-3496-B575-AFA4582A9007}</Project>
+      <Name>geo_parametrizedline_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_parametrizedline_2.vcxproj">
+      <Project>{C7A23086-AC3F-391D-B466-65E13BC49BBA}</Project>
+      <Name>geo_parametrizedline_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_parametrizedline_3.vcxproj">
+      <Project>{0300CFEB-339E-3C6E-967E-5B70C0440FE2}</Project>
+      <Name>geo_parametrizedline_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_parametrizedline_4.vcxproj">
+      <Project>{4E3E9D7D-7348-3DFC-AD26-9BD7907F01F8}</Project>
+      <Name>geo_parametrizedline_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_quaternion_1.vcxproj">
+      <Project>{004C9DA0-9D56-3824-AF6A-1BD7AEA76A52}</Project>
+      <Name>geo_quaternion_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_quaternion_2.vcxproj">
+      <Project>{34EB237C-59B2-3AC6-AB4F-C07C99D60C8C}</Project>
+      <Name>geo_quaternion_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_quaternion_3.vcxproj">
+      <Project>{5893C306-A707-3FCC-A474-693C7CFFB57D}</Project>
+      <Name>geo_quaternion_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_transformations_1.vcxproj">
+      <Project>{855F9941-643D-30C6-8588-0B63D666411E}</Project>
+      <Name>geo_transformations_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_transformations_2.vcxproj">
+      <Project>{900CB5A4-E884-392C-9A15-BBDA65C05053}</Project>
+      <Name>geo_transformations_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_transformations_3.vcxproj">
+      <Project>{B3172006-F638-3A0E-AE93-13D66760AA80}</Project>
+      <Name>geo_transformations_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_transformations_4.vcxproj">
+      <Project>{28C39763-9A49-3FBC-8B9C-386EFE8FAF0A}</Project>
+      <Name>geo_transformations_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_transformations_5.vcxproj">
+      <Project>{463CCE70-6CDF-3A43-9BAD-E6580F52FF67}</Project>
+      <Name>geo_transformations_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_transformations_6.vcxproj">
+      <Project>{519E0D44-EA93-33B0-A204-D4625CBE886D}</Project>
+      <Name>geo_transformations_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_transformations_7.vcxproj">
+      <Project>{32D52584-E275-3473-A29C-6858A3D654A4}</Project>
+      <Name>geo_transformations_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_transformations_8.vcxproj">
+      <Project>{37D59BE3-8E80-3AE1-8F63-8068CEF7BE19}</Project>
+      <Name>geo_transformations_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\geo_transformations_9.vcxproj">
+      <Project>{8C5E58AE-134B-3C20-9B1A-A4173FBC8967}</Project>
+      <Name>geo_transformations_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\half_float.vcxproj">
+      <Project>{20732FB2-1068-3E58-997D-4D4DD4FDF091}</Project>
+      <Name>half_float</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\hessenberg_1.vcxproj">
+      <Project>{6C3C3E56-6606-3294-9802-BD13463249B0}</Project>
+      <Name>hessenberg_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\hessenberg_2.vcxproj">
+      <Project>{552D06B5-FD19-3F1B-B27F-C570C8E54BB5}</Project>
+      <Name>hessenberg_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\hessenberg_3.vcxproj">
+      <Project>{270C9FD0-9529-3C3E-B6ED-3FEA972A05C9}</Project>
+      <Name>hessenberg_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\hessenberg_4.vcxproj">
+      <Project>{B1D7F7D3-7DE8-30BE-96FE-9BB83E935D61}</Project>
+      <Name>hessenberg_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\hessenberg_5.vcxproj">
+      <Project>{688650D2-E4E3-3A04-9933-BFAFAB5DE732}</Project>
+      <Name>hessenberg_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\hessenberg_6.vcxproj">
+      <Project>{23FC0379-6E63-32E2-903C-79A9CE645226}</Project>
+      <Name>hessenberg_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\householder_1.vcxproj">
+      <Project>{882FB809-761A-39CF-A306-C801E8D7EC49}</Project>
+      <Name>householder_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\householder_2.vcxproj">
+      <Project>{0C1345FA-2172-3309-8DFB-649E5AABD60C}</Project>
+      <Name>householder_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\householder_3.vcxproj">
+      <Project>{4108A08B-5055-3D5F-A8D6-6869272058A4}</Project>
+      <Name>householder_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\householder_4.vcxproj">
+      <Project>{958CC5C9-35AF-3C8C-932F-78C829594E10}</Project>
+      <Name>householder_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\householder_5.vcxproj">
+      <Project>{C6E0BEE4-AF79-3E5B-B66D-ED8D984AF5C2}</Project>
+      <Name>householder_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\householder_6.vcxproj">
+      <Project>{B9A39485-03CE-3E90-A8FB-F6D6D86218EA}</Project>
+      <Name>householder_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\householder_7.vcxproj">
+      <Project>{75852470-DB23-3F63-99EF-1998D49289BB}</Project>
+      <Name>householder_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\householder_8.vcxproj">
+      <Project>{58C2A0B8-860F-30CF-B7EA-BD63CE5828F3}</Project>
+      <Name>householder_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\incomplete_cholesky_1.vcxproj">
+      <Project>{71B084A8-9233-3FDE-B40C-5EE7859F5B96}</Project>
+      <Name>incomplete_cholesky_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\incomplete_cholesky_2.vcxproj">
+      <Project>{A0E9F1F2-B152-3D2B-9752-6E50447EFF1E}</Project>
+      <Name>incomplete_cholesky_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\incomplete_cholesky_3.vcxproj">
+      <Project>{97E62CB9-4D9A-31A7-9C90-B19E5D5FC4AE}</Project>
+      <Name>incomplete_cholesky_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\indexed_view_1.vcxproj">
+      <Project>{946D1CFA-12E5-336C-BDAF-45A8BBC82289}</Project>
+      <Name>indexed_view_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\indexed_view_2.vcxproj">
+      <Project>{9541AFAE-2E80-3067-9675-86F635B11494}</Project>
+      <Name>indexed_view_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\indexed_view_3.vcxproj">
+      <Project>{912C6BC1-9482-3BDD-B48D-EDB8A1E3C9AD}</Project>
+      <Name>indexed_view_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inplace_decomposition_1.vcxproj">
+      <Project>{5CA4847D-4F09-3468-8BBD-66B91EE0546E}</Project>
+      <Name>inplace_decomposition_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inplace_decomposition_2.vcxproj">
+      <Project>{4A063A75-7EF7-317A-9E42-EFA108EEB0D5}</Project>
+      <Name>inplace_decomposition_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inplace_decomposition_3.vcxproj">
+      <Project>{3F0B114D-E427-3003-BB47-FD19144CBC58}</Project>
+      <Name>inplace_decomposition_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inplace_decomposition_4.vcxproj">
+      <Project>{08F3F39B-399B-3DB2-84B1-CCB1A4D9CFAA}</Project>
+      <Name>inplace_decomposition_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inplace_decomposition_5.vcxproj">
+      <Project>{581D89E2-5B9D-383F-94CB-F579C1EABEA1}</Project>
+      <Name>inplace_decomposition_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inplace_decomposition_6.vcxproj">
+      <Project>{E91DA6BF-FFEA-397D-85B3-C145F9A744F5}</Project>
+      <Name>inplace_decomposition_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inplace_decomposition_7.vcxproj">
+      <Project>{E80E404F-035B-3B29-A5B4-0D73E235D8D7}</Project>
+      <Name>inplace_decomposition_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inplace_decomposition_8.vcxproj">
+      <Project>{F4848042-4D7B-3655-86D2-9E1BF2A58D9B}</Project>
+      <Name>inplace_decomposition_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\integer_types_1.vcxproj">
+      <Project>{54C68194-D9A4-3518-8061-0A72DC248B3A}</Project>
+      <Name>integer_types_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\integer_types_2.vcxproj">
+      <Project>{C93AFB75-1E83-3C19-AF01-E464DCC03041}</Project>
+      <Name>integer_types_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\integer_types_3.vcxproj">
+      <Project>{5F14D780-285F-3B38-90F6-CBACF31EB993}</Project>
+      <Name>integer_types_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\integer_types_4.vcxproj">
+      <Project>{42219345-930A-328A-BBA4-615118A9D7BC}</Project>
+      <Name>integer_types_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\integer_types_5.vcxproj">
+      <Project>{11C09E37-85EC-3054-A40B-BDEBBAFE1B74}</Project>
+      <Name>integer_types_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\integer_types_6.vcxproj">
+      <Project>{52F4819C-CA26-3145-9E2D-DEADEC57896A}</Project>
+      <Name>integer_types_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\integer_types_7.vcxproj">
+      <Project>{B9E8A15F-FAA1-39BE-A73F-2A85ABEE0299}</Project>
+      <Name>integer_types_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\integer_types_8.vcxproj">
+      <Project>{6582A116-43B9-335E-8526-6F064F8DD62C}</Project>
+      <Name>integer_types_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\integer_types_9.vcxproj">
+      <Project>{DDA63F9B-2C14-3240-B141-9F0339FA8C17}</Project>
+      <Name>integer_types_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inverse_1.vcxproj">
+      <Project>{D79DB8A9-23A8-30DC-9105-9EF2AD4071C0}</Project>
+      <Name>inverse_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inverse_2.vcxproj">
+      <Project>{BCB11015-D641-33F9-8046-3247E8805A97}</Project>
+      <Name>inverse_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inverse_3.vcxproj">
+      <Project>{B50F30AA-CFD8-30B7-909D-25A00E49D64D}</Project>
+      <Name>inverse_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inverse_4.vcxproj">
+      <Project>{6F82E0E9-16BF-3B3E-B14D-568DC0AB05A1}</Project>
+      <Name>inverse_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inverse_5.vcxproj">
+      <Project>{FA75276C-09BA-3A6B-B0EC-98B88CDE3308}</Project>
+      <Name>inverse_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inverse_6.vcxproj">
+      <Project>{071B62AA-C239-3260-B55F-C132FA1481B0}</Project>
+      <Name>inverse_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inverse_7.vcxproj">
+      <Project>{421DB028-7081-3661-97F4-61F7F99483BE}</Project>
+      <Name>inverse_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\inverse_8.vcxproj">
+      <Project>{8159A898-FCD0-3589-AA14-13E44B36C5E6}</Project>
+      <Name>inverse_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\io.vcxproj">
+      <Project>{61A54056-9903-37F7-8A00-C9E1CAB8EF66}</Project>
+      <Name>io</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\is_same_dense.vcxproj">
+      <Project>{0D111029-A952-34EB-A59A-5CD10718EFB3}</Project>
+      <Name>is_same_dense</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobi_1.vcxproj">
+      <Project>{277CB5BC-B36D-336B-98AD-EA05C3EB0774}</Project>
+      <Name>jacobi_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobi_2.vcxproj">
+      <Project>{9F54EF54-3CF6-3FF9-900A-BC503BBF1A1A}</Project>
+      <Name>jacobi_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobi_3.vcxproj">
+      <Project>{499AD9FF-9784-3734-8904-F1CE9F0EAC63}</Project>
+      <Name>jacobi_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobi_4.vcxproj">
+      <Project>{C73D5CF5-5977-3619-BF48-145BD1599B69}</Project>
+      <Name>jacobi_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobi_5.vcxproj">
+      <Project>{DBA756D8-A04E-3F94-B424-E234F17D35E2}</Project>
+      <Name>jacobi_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobi_6.vcxproj">
+      <Project>{CFCC3207-2BB9-3961-943E-F4C814A22C7C}</Project>
+      <Name>jacobi_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_1.vcxproj">
+      <Project>{B20AB02D-282C-3C79-86C7-4A695DA38680}</Project>
+      <Name>jacobisvd_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_10.vcxproj">
+      <Project>{5C5F6ECB-4BB0-346F-A59A-06B7614A220D}</Project>
+      <Name>jacobisvd_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_11.vcxproj">
+      <Project>{D6103D50-A052-3BEB-987A-D4369071E06A}</Project>
+      <Name>jacobisvd_11</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_12.vcxproj">
+      <Project>{393A4E50-C6C8-3B5D-B7AB-38C353410F6D}</Project>
+      <Name>jacobisvd_12</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_13.vcxproj">
+      <Project>{BB43099D-96E4-3F36-96AD-2346E7B25EAB}</Project>
+      <Name>jacobisvd_13</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_2.vcxproj">
+      <Project>{F4B57871-67BB-38BB-BFD9-1FEF5A3E36CE}</Project>
+      <Name>jacobisvd_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_3.vcxproj">
+      <Project>{F93A3A3D-277E-332A-9E30-CD7D4F69A9AD}</Project>
+      <Name>jacobisvd_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_4.vcxproj">
+      <Project>{CA2506F7-25E2-3318-990A-FAFE1152436E}</Project>
+      <Name>jacobisvd_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_5.vcxproj">
+      <Project>{8DF086F0-CD5D-3EEA-AC7C-58DDE0B207B0}</Project>
+      <Name>jacobisvd_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_6.vcxproj">
+      <Project>{A48DC96B-657F-39D0-8F2C-AE39E458B3CF}</Project>
+      <Name>jacobisvd_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_7.vcxproj">
+      <Project>{1FBBB2F1-CC7D-3052-8E31-B5116F5E2289}</Project>
+      <Name>jacobisvd_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_8.vcxproj">
+      <Project>{9A3B4006-5C29-349B-BB9B-B2A6200B487D}</Project>
+      <Name>jacobisvd_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\jacobisvd_9.vcxproj">
+      <Project>{3BD7CE53-3648-3EF9-BCC0-73F5874CD5B5}</Project>
+      <Name>jacobisvd_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\linearstructure_1.vcxproj">
+      <Project>{A3F76654-8119-33DB-AE04-82D35B3643AD}</Project>
+      <Name>linearstructure_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\linearstructure_10.vcxproj">
+      <Project>{A518594F-F788-31CA-A4DB-5D7D9249D8EB}</Project>
+      <Name>linearstructure_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\linearstructure_11.vcxproj">
+      <Project>{EF05B38E-1E58-32E6-9CAD-601262772F4F}</Project>
+      <Name>linearstructure_11</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\linearstructure_2.vcxproj">
+      <Project>{FE4583F6-CAC9-3E6B-A5C6-81D4C50B55FF}</Project>
+      <Name>linearstructure_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\linearstructure_3.vcxproj">
+      <Project>{C0F6C528-657A-3F58-8247-65E725784957}</Project>
+      <Name>linearstructure_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\linearstructure_4.vcxproj">
+      <Project>{564ABF5D-E524-3A22-9DB0-EB6272170542}</Project>
+      <Name>linearstructure_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\linearstructure_5.vcxproj">
+      <Project>{B6859F30-F19F-324E-96C2-A7F1D8D7CE1E}</Project>
+      <Name>linearstructure_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\linearstructure_6.vcxproj">
+      <Project>{55912A71-D325-3165-99CF-870338979596}</Project>
+      <Name>linearstructure_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\linearstructure_7.vcxproj">
+      <Project>{D3B6674B-ECC6-3C2F-9F2B-56C56945893A}</Project>
+      <Name>linearstructure_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\linearstructure_8.vcxproj">
+      <Project>{6AF632B4-1D41-332D-BB9B-A9B668F36DFC}</Project>
+      <Name>linearstructure_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\linearstructure_9.vcxproj">
+      <Project>{EEAE6718-E0B9-3D6C-9690-5C8661824E3D}</Project>
+      <Name>linearstructure_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\lscg_1.vcxproj">
+      <Project>{4A014E8B-BD14-333D-B46E-417DA2DDDC5C}</Project>
+      <Name>lscg_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\lscg_2.vcxproj">
+      <Project>{ABB8CBFD-3336-328A-92E9-38BF68A5F48B}</Project>
+      <Name>lscg_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\lu_1.vcxproj">
+      <Project>{EE074B24-F270-3E4E-BAA7-F62ADE7FCDE4}</Project>
+      <Name>lu_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\lu_2.vcxproj">
+      <Project>{B9963BEC-533A-3103-9F4E-7D9551A4AFFD}</Project>
+      <Name>lu_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\lu_3.vcxproj">
+      <Project>{B49DE1A9-B9AD-3D2C-B357-8B524A225E14}</Project>
+      <Name>lu_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\lu_4.vcxproj">
+      <Project>{33F4A666-4327-3EA3-85FF-4A3B81614FE6}</Project>
+      <Name>lu_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\lu_5.vcxproj">
+      <Project>{D224F19D-7152-32C0-BEC3-AE93EBCC269E}</Project>
+      <Name>lu_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\lu_6.vcxproj">
+      <Project>{BB9D737C-5124-3A3F-9040-86A4BD84BDED}</Project>
+      <Name>lu_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\lu_7.vcxproj">
+      <Project>{78ECD8C1-C2F5-3765-91B8-404689EC5306}</Project>
+      <Name>lu_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\lu_9.vcxproj">
+      <Project>{5470A45B-647B-320B-834A-51344394AB1B}</Project>
+      <Name>lu_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapped_matrix_1.vcxproj">
+      <Project>{0898E027-A45F-380A-A9A5-99960CB0EB30}</Project>
+      <Name>mapped_matrix_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapped_matrix_10.vcxproj">
+      <Project>{0B040F17-04EC-33CF-9D78-83D02A721A9C}</Project>
+      <Name>mapped_matrix_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapped_matrix_11.vcxproj">
+      <Project>{E8DEC23F-9EF6-3B5F-9F9B-35D6FA4306BF}</Project>
+      <Name>mapped_matrix_11</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapped_matrix_2.vcxproj">
+      <Project>{F31E5233-1769-38FC-820F-BB3A8EDA97F8}</Project>
+      <Name>mapped_matrix_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapped_matrix_3.vcxproj">
+      <Project>{BB174661-FD6B-3EC6-9A81-7C615640F37A}</Project>
+      <Name>mapped_matrix_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapped_matrix_4.vcxproj">
+      <Project>{E6484AF6-00AE-3A33-B32E-7F0546A7E505}</Project>
+      <Name>mapped_matrix_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapped_matrix_5.vcxproj">
+      <Project>{F2316AE2-77D7-30EC-A11C-5BD7DF3C1124}</Project>
+      <Name>mapped_matrix_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapped_matrix_6.vcxproj">
+      <Project>{D9F8670C-6281-3729-85B9-879874A8DA6F}</Project>
+      <Name>mapped_matrix_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapped_matrix_7.vcxproj">
+      <Project>{308C1B18-3399-3C34-A28F-9573AA282952}</Project>
+      <Name>mapped_matrix_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapped_matrix_8.vcxproj">
+      <Project>{BF67AC0C-939F-3C29-A101-49B0C9393A42}</Project>
+      <Name>mapped_matrix_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapped_matrix_9.vcxproj">
+      <Project>{EAD15B31-C031-31CC-8F04-2DC918E322FA}</Project>
+      <Name>mapped_matrix_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstaticmethods_1.vcxproj">
+      <Project>{DAC5EB14-488A-3DF7-B89F-A2123E3E99DB}</Project>
+      <Name>mapstaticmethods_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstaticmethods_2.vcxproj">
+      <Project>{B33EAFB2-7EE9-348F-9AED-8C1B176D3625}</Project>
+      <Name>mapstaticmethods_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstaticmethods_3.vcxproj">
+      <Project>{E626C1C9-04D2-31BF-BC45-7DD67EAAF35F}</Project>
+      <Name>mapstaticmethods_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstaticmethods_4.vcxproj">
+      <Project>{2756E936-1A79-3FB1-9AC2-A14432D3D753}</Project>
+      <Name>mapstaticmethods_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstaticmethods_5.vcxproj">
+      <Project>{682D90E0-0FFC-3D75-8E35-0AE01DEBD4BA}</Project>
+      <Name>mapstaticmethods_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstaticmethods_6.vcxproj">
+      <Project>{5ACE4233-0711-3165-A504-DE98D819B526}</Project>
+      <Name>mapstaticmethods_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstaticmethods_7.vcxproj">
+      <Project>{99835436-F948-3134-8545-8E1A3DDFB61F}</Project>
+      <Name>mapstaticmethods_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstaticmethods_8.vcxproj">
+      <Project>{D30B78EE-B81D-3868-89D3-3EFA19A7376E}</Project>
+      <Name>mapstaticmethods_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstride_1.vcxproj">
+      <Project>{7B2770F4-B70B-35CC-82FA-7B6B929F27E2}</Project>
+      <Name>mapstride_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstride_2.vcxproj">
+      <Project>{CFF7ACA1-3C87-35FC-8AC4-7836B14A0DB9}</Project>
+      <Name>mapstride_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstride_3.vcxproj">
+      <Project>{36EEF926-2987-32BD-A4D1-95F4DF5A3618}</Project>
+      <Name>mapstride_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstride_4.vcxproj">
+      <Project>{00CE0EA4-CE85-3C44-8742-56ED51B103B4}</Project>
+      <Name>mapstride_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstride_5.vcxproj">
+      <Project>{E24B789E-73B4-3E69-A359-B0D6FD285C00}</Project>
+      <Name>mapstride_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mapstride_6.vcxproj">
+      <Project>{3D61FE45-B273-3BA9-A94A-7D07DDBD9CE8}</Project>
+      <Name>mapstride_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\meta.vcxproj">
+      <Project>{5C8B0830-AB3F-3490-A763-F26931DE99F0}</Project>
+      <Name>meta</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\miscmatrices_1.vcxproj">
+      <Project>{63F8E535-C1A5-37CF-BC2F-63B9EAE01A80}</Project>
+      <Name>miscmatrices_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\miscmatrices_2.vcxproj">
+      <Project>{ABADAC42-7D8C-32F7-95C8-0E55FA8A604E}</Project>
+      <Name>miscmatrices_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\miscmatrices_3.vcxproj">
+      <Project>{179971BA-598C-3C8C-9180-6139031FA976}</Project>
+      <Name>miscmatrices_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\miscmatrices_4.vcxproj">
+      <Project>{6E229A93-F97F-303D-B040-2CB53D8E4D76}</Project>
+      <Name>miscmatrices_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\miscmatrices_5.vcxproj">
+      <Project>{17904079-F7CD-3CBF-A259-CCB4AB1B8DED}</Project>
+      <Name>miscmatrices_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mixingtypes_1.vcxproj">
+      <Project>{A92C137D-14C2-381F-9500-6554ABCE065E}</Project>
+      <Name>mixingtypes_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mixingtypes_2.vcxproj">
+      <Project>{A8496A32-B4D6-3ECA-BCC9-F98C696F3BB4}</Project>
+      <Name>mixingtypes_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mixingtypes_3.vcxproj">
+      <Project>{B92E1D30-3801-31F3-B6AE-BC366C98A440}</Project>
+      <Name>mixingtypes_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mixingtypes_4.vcxproj">
+      <Project>{4AEBCAFF-DBB1-3FD9-ADD5-53B75C6B3FA9}</Project>
+      <Name>mixingtypes_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mixingtypes_5.vcxproj">
+      <Project>{F3983EF8-DA1C-38C1-B4AA-5BECB4EAD74E}</Project>
+      <Name>mixingtypes_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mixingtypes_6.vcxproj">
+      <Project>{903EA492-D991-3C98-9717-353EECF98319}</Project>
+      <Name>mixingtypes_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mixingtypes_7.vcxproj">
+      <Project>{17E8F5D4-E8EA-3C8E-88D6-E64CBAF1EF27}</Project>
+      <Name>mixingtypes_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\mpl2only.vcxproj">
+      <Project>{2AFFBF8E-0BA8-3DCA-8632-A6443CBC2F2F}</Project>
+      <Name>mpl2only</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nestbyvalue.vcxproj">
+      <Project>{C5C99B1D-04B6-3C82-BF04-234D37AD3EFF}</Project>
+      <Name>nestbyvalue</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nesting_ops_1.vcxproj">
+      <Project>{27B2C907-8D97-3D69-A16B-76C8819898C9}</Project>
+      <Name>nesting_ops_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nesting_ops_2.vcxproj">
+      <Project>{A0A1070C-F3A3-3EE4-A960-F610C1F9C568}</Project>
+      <Name>nesting_ops_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nesting_ops_3.vcxproj">
+      <Project>{29215770-BE83-3BDD-AFC1-46607D871F77}</Project>
+      <Name>nesting_ops_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nesting_ops_4.vcxproj">
+      <Project>{508243E9-BC19-3E54-B026-2AA42B1E3F5E}</Project>
+      <Name>nesting_ops_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nomalloc_1.vcxproj">
+      <Project>{5E9C1F3E-CD52-34BE-B6EE-65BA6FEBEA38}</Project>
+      <Name>nomalloc_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nomalloc_2.vcxproj">
+      <Project>{9ED45C84-388E-3314-88C5-541BE6D84732}</Project>
+      <Name>nomalloc_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nomalloc_3.vcxproj">
+      <Project>{9B7491DC-DAF4-3D62-B097-811ADDA0D1CC}</Project>
+      <Name>nomalloc_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nomalloc_4.vcxproj">
+      <Project>{1E61CB9E-F83C-3DF5-99CA-398612726A31}</Project>
+      <Name>nomalloc_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nomalloc_5.vcxproj">
+      <Project>{2AB5C7F8-1EA7-3DD6-82E0-0A45E1BBE4A0}</Project>
+      <Name>nomalloc_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nomalloc_6.vcxproj">
+      <Project>{6CDECDC3-DC9B-3DEB-924C-9AE03B8BBF55}</Project>
+      <Name>nomalloc_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nomalloc_7.vcxproj">
+      <Project>{46053B61-D7A1-3748-AA62-9DF603E343EB}</Project>
+      <Name>nomalloc_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nomalloc_8.vcxproj">
+      <Project>{D58D7203-98A0-32D1-82DC-ED722A895A52}</Project>
+      <Name>nomalloc_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nullary_1.vcxproj">
+      <Project>{701C8A4B-622E-3E22-967C-DFF7793D18CF}</Project>
+      <Name>nullary_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nullary_10.vcxproj">
+      <Project>{AEA8B9CC-C85D-386D-9170-7B2AD6B42E52}</Project>
+      <Name>nullary_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nullary_2.vcxproj">
+      <Project>{B534741A-F385-3C84-B114-36BDD185A914}</Project>
+      <Name>nullary_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nullary_3.vcxproj">
+      <Project>{5F20CD14-01B3-33D6-9DBE-FEEA1489A3FC}</Project>
+      <Name>nullary_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nullary_4.vcxproj">
+      <Project>{37DDC86E-EBAF-3E31-96CD-06AE0BAD2BE2}</Project>
+      <Name>nullary_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nullary_5.vcxproj">
+      <Project>{A3307C5A-17F1-307F-8E2B-175E0046A8BA}</Project>
+      <Name>nullary_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nullary_6.vcxproj">
+      <Project>{767EAB58-4ED9-39C4-9CE8-460D43151879}</Project>
+      <Name>nullary_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nullary_7.vcxproj">
+      <Project>{C21C3A96-21E9-38B0-A0C0-BAE9B95E556E}</Project>
+      <Name>nullary_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nullary_8.vcxproj">
+      <Project>{957F127D-A68B-3A9D-9F61-CD5A8C083B64}</Project>
+      <Name>nullary_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\nullary_9.vcxproj">
+      <Project>{AE92A336-B723-3C65-AD66-BC9C9B7D76F7}</Project>
+      <Name>nullary_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\num_dimensions.vcxproj">
+      <Project>{FE5B5EEA-21AA-39D7-BFB2-6340F31ED597}</Project>
+      <Name>num_dimensions</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\numext.vcxproj">
+      <Project>{6B6C3364-5223-3E0E-BF3A-D689D0848942}</Project>
+      <Name>numext</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_1.vcxproj">
+      <Project>{AD40C1DF-2FE3-304F-B637-621C21874339}</Project>
+      <Name>packetmath_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_10.vcxproj">
+      <Project>{EE0033AE-D8DD-3D08-BB82-AC4E034A0D4A}</Project>
+      <Name>packetmath_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_11.vcxproj">
+      <Project>{23D3C968-8917-3408-ABAC-67CFF1935523}</Project>
+      <Name>packetmath_11</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_12.vcxproj">
+      <Project>{D50CD0BF-CE25-37C9-BE65-C3358B1FDC32}</Project>
+      <Name>packetmath_12</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_13.vcxproj">
+      <Project>{1CBB9DA4-872C-3926-A920-1216F380E1B8}</Project>
+      <Name>packetmath_13</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_14.vcxproj">
+      <Project>{C815761B-2F03-3DFB-B0AD-A6D67C6E2482}</Project>
+      <Name>packetmath_14</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_15.vcxproj">
+      <Project>{5E0E777E-6653-333F-8092-B0B11406C179}</Project>
+      <Name>packetmath_15</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_2.vcxproj">
+      <Project>{2086FEFD-6C55-3EC3-9CAA-7EED97750ADD}</Project>
+      <Name>packetmath_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_3.vcxproj">
+      <Project>{0863CBE5-639D-365E-B7B8-6ED9C65F7DD7}</Project>
+      <Name>packetmath_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_4.vcxproj">
+      <Project>{610CC034-0AE5-3CFC-A63B-2201C6A11007}</Project>
+      <Name>packetmath_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_5.vcxproj">
+      <Project>{30746287-D000-3A4D-984A-7840F5173381}</Project>
+      <Name>packetmath_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_6.vcxproj">
+      <Project>{D61BF0CA-E460-3CCD-A75D-06C93BE80459}</Project>
+      <Name>packetmath_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_7.vcxproj">
+      <Project>{E9DFB02A-F8B3-35EC-9A16-32EB297F7B5D}</Project>
+      <Name>packetmath_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_8.vcxproj">
+      <Project>{C61251CF-E608-335D-B158-B66C8B77F2DE}</Project>
+      <Name>packetmath_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\packetmath_9.vcxproj">
+      <Project>{F73632F9-F92B-3C80-80B7-5C1B8C9D75C5}</Project>
+      <Name>packetmath_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\permutationmatrices_1.vcxproj">
+      <Project>{62EB1AE0-0895-37F4-B3B5-5E2D4E709C94}</Project>
+      <Name>permutationmatrices_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\permutationmatrices_2.vcxproj">
+      <Project>{9355C4DC-DA6A-383D-BD14-6DC5D21AED65}</Project>
+      <Name>permutationmatrices_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\permutationmatrices_3.vcxproj">
+      <Project>{F41DD1C8-48B9-3A27-BBF5-D283BF2FD070}</Project>
+      <Name>permutationmatrices_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\permutationmatrices_4.vcxproj">
+      <Project>{8B9233A4-FC81-3DD5-ACFB-2DF7B342EF00}</Project>
+      <Name>permutationmatrices_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\permutationmatrices_5.vcxproj">
+      <Project>{14723B4C-54A2-3C8A-87AA-BA59003B5532}</Project>
+      <Name>permutationmatrices_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\permutationmatrices_6.vcxproj">
+      <Project>{8FA445B3-55EF-3669-B381-06B968C3EF1D}</Project>
+      <Name>permutationmatrices_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\permutationmatrices_7.vcxproj">
+      <Project>{4C56858D-ECA4-39E9-A585-3764187397B0}</Project>
+      <Name>permutationmatrices_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\prec_inverse_4x4_1.vcxproj">
+      <Project>{2DC0B47D-FEEC-356B-8BEC-EC3B93BAEE09}</Project>
+      <Name>prec_inverse_4x4_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\prec_inverse_4x4_2.vcxproj">
+      <Project>{EA624AAF-C7F2-3A3A-8251-425758C6BBA2}</Project>
+      <Name>prec_inverse_4x4_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\prec_inverse_4x4_3.vcxproj">
+      <Project>{1AF7ED97-35FF-3420-B2E0-407CDC790C8A}</Project>
+      <Name>prec_inverse_4x4_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_extra_1.vcxproj">
+      <Project>{150EC5DC-4D65-330D-9B20-0C28040CB3E7}</Project>
+      <Name>product_extra_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_extra_2.vcxproj">
+      <Project>{32A43B3C-43A0-33D4-96BD-ED8B12EC5AE2}</Project>
+      <Name>product_extra_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_extra_3.vcxproj">
+      <Project>{5F44EC11-EEF7-377D-A662-6B824443C204}</Project>
+      <Name>product_extra_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_extra_4.vcxproj">
+      <Project>{073F9BA2-A1FD-3194-8EC2-E6D44D12EFBA}</Project>
+      <Name>product_extra_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_extra_5.vcxproj">
+      <Project>{91DA1534-8621-39C4-ACCA-9248450C56A3}</Project>
+      <Name>product_extra_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_extra_6.vcxproj">
+      <Project>{29D29DF7-BDD7-3B9E-8E06-203051C4D3FF}</Project>
+      <Name>product_extra_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_extra_7.vcxproj">
+      <Project>{1E20D35C-8C0F-30CD-A97C-F0C14469FD73}</Project>
+      <Name>product_extra_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_extra_8.vcxproj">
+      <Project>{691691AC-5123-3AB0-AEDA-B6A668AFAE1A}</Project>
+      <Name>product_extra_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_large_1.vcxproj">
+      <Project>{3F070522-7CA1-311E-ACB2-D0CE9EB6901E}</Project>
+      <Name>product_large_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_large_10.vcxproj">
+      <Project>{38B04570-1E23-3418-A43D-CE7D47FF2072}</Project>
+      <Name>product_large_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_large_2.vcxproj">
+      <Project>{48D78F99-C924-3F39-87C8-97B88F58669A}</Project>
+      <Name>product_large_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_large_3.vcxproj">
+      <Project>{7CE6F75B-595D-3368-96B8-73A43E5D7A7B}</Project>
+      <Name>product_large_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_large_4.vcxproj">
+      <Project>{1432DA22-4F35-3798-AB01-3C0E709993FC}</Project>
+      <Name>product_large_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_large_5.vcxproj">
+      <Project>{57EE893B-1BC7-3BBE-ACCD-AF8CAD55CBC0}</Project>
+      <Name>product_large_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_large_6.vcxproj">
+      <Project>{712FD03A-98DB-39F3-9505-8A08EA677292}</Project>
+      <Name>product_large_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_large_7.vcxproj">
+      <Project>{544AB65C-F473-3275-A479-74045BA91E16}</Project>
+      <Name>product_large_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_large_8.vcxproj">
+      <Project>{18685375-BF3E-3DB8-BCCC-678D7101B24B}</Project>
+      <Name>product_large_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_large_9.vcxproj">
+      <Project>{51B932BE-4670-3A68-811C-068469639DC1}</Project>
+      <Name>product_large_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_mmtr_1.vcxproj">
+      <Project>{083869F1-1999-3336-8912-EC07C6D60336}</Project>
+      <Name>product_mmtr_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_mmtr_2.vcxproj">
+      <Project>{D8BF7B9A-AF47-37AA-BEA6-B9865DC6DFE3}</Project>
+      <Name>product_mmtr_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_mmtr_3.vcxproj">
+      <Project>{78F06E4D-8E90-3D4D-9D0C-36AF8C9F54D2}</Project>
+      <Name>product_mmtr_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_mmtr_4.vcxproj">
+      <Project>{6C27D054-333D-360A-ADF3-C049EEB79808}</Project>
+      <Name>product_mmtr_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_notemporary_1.vcxproj">
+      <Project>{101EA0B3-0FEF-3851-B127-0703E8CD8B05}</Project>
+      <Name>product_notemporary_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_notemporary_2.vcxproj">
+      <Project>{D34C5FD6-C573-329C-8A20-0DE534F07D1D}</Project>
+      <Name>product_notemporary_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_notemporary_3.vcxproj">
+      <Project>{EBD5E400-1663-3480-BFB0-CCCD52C71064}</Project>
+      <Name>product_notemporary_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_notemporary_4.vcxproj">
+      <Project>{B155496A-D2F4-34FB-A43F-1175E7420F00}</Project>
+      <Name>product_notemporary_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_selfadjoint_1.vcxproj">
+      <Project>{7BDE5049-AA5F-3A64-8057-DE22401DC4D9}</Project>
+      <Name>product_selfadjoint_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_selfadjoint_2.vcxproj">
+      <Project>{1203CD3E-480B-3D71-A78C-9A4EB45E38E3}</Project>
+      <Name>product_selfadjoint_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_selfadjoint_3.vcxproj">
+      <Project>{A131DCAC-9E70-32CB-95AC-3D557D48CDD8}</Project>
+      <Name>product_selfadjoint_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_selfadjoint_4.vcxproj">
+      <Project>{F063D9D0-07B7-385B-8D98-5F13167AE7AC}</Project>
+      <Name>product_selfadjoint_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_selfadjoint_5.vcxproj">
+      <Project>{6726EAA7-F6D3-3023-B067-FBDC4DB3B063}</Project>
+      <Name>product_selfadjoint_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_selfadjoint_6.vcxproj">
+      <Project>{DA8A55FC-99B2-30FD-9CD0-F8C612BFB7FF}</Project>
+      <Name>product_selfadjoint_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_selfadjoint_7.vcxproj">
+      <Project>{F94517E4-4B81-3597-8E07-6487CC199DE2}</Project>
+      <Name>product_selfadjoint_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_1.vcxproj">
+      <Project>{16EF4D04-3B06-3440-9531-B0CCA1ABE32E}</Project>
+      <Name>product_small_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_11.vcxproj">
+      <Project>{175F34F6-5004-3F2E-A5B6-29CD18096C4A}</Project>
+      <Name>product_small_11</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_12.vcxproj">
+      <Project>{2AE6E7C3-31FC-3659-91C1-08643513DD64}</Project>
+      <Name>product_small_12</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_13.vcxproj">
+      <Project>{D3BD6CC0-4B0C-3E66-B6F9-9E9674E8372B}</Project>
+      <Name>product_small_13</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_2.vcxproj">
+      <Project>{AFFA9218-63FD-305A-988E-D5972BE52CFE}</Project>
+      <Name>product_small_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_21.vcxproj">
+      <Project>{1B8570C7-9109-3563-BBAD-EEC202B38891}</Project>
+      <Name>product_small_21</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_22.vcxproj">
+      <Project>{E61C49C6-656C-3B08-BF2B-4BD6236EFBB7}</Project>
+      <Name>product_small_22</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_23.vcxproj">
+      <Project>{54EAF0C2-A3DD-37B9-89BC-203C486D4647}</Project>
+      <Name>product_small_23</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_3.vcxproj">
+      <Project>{FB0FB642-3DEB-3B7B-BAE6-AB70359AA0CB}</Project>
+      <Name>product_small_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_31.vcxproj">
+      <Project>{5B3798B2-C6AF-36D3-B385-A9FF82E37122}</Project>
+      <Name>product_small_31</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_32.vcxproj">
+      <Project>{0720FE51-C0BC-3A03-9AA0-4CFB4BFEED17}</Project>
+      <Name>product_small_32</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_33.vcxproj">
+      <Project>{F32FF22E-149D-35CD-9D9B-733F73653C8C}</Project>
+      <Name>product_small_33</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_4.vcxproj">
+      <Project>{01864E1E-0823-3077-A028-17A60A23821C}</Project>
+      <Name>product_small_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_41.vcxproj">
+      <Project>{D188B8C9-5C39-385F-89E0-8FDF06ADF7A8}</Project>
+      <Name>product_small_41</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_42.vcxproj">
+      <Project>{20F6BDF6-C8E6-374C-A92E-7CE98CB1DE5E}</Project>
+      <Name>product_small_42</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_43.vcxproj">
+      <Project>{D3E7FF16-3F18-3AEC-8FD5-9631437415A6}</Project>
+      <Name>product_small_43</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_5.vcxproj">
+      <Project>{289D6F8E-C09A-301A-8125-66B656BCB1D7}</Project>
+      <Name>product_small_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_6.vcxproj">
+      <Project>{5DF51572-3D74-37A1-BD53-0A802E8F0AC4}</Project>
+      <Name>product_small_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_7.vcxproj">
+      <Project>{5CB7FB74-B2FE-36BA-9E48-17841BE612A7}</Project>
+      <Name>product_small_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_8.vcxproj">
+      <Project>{F3179262-E7AA-3B69-BC16-6B1CB8785852}</Project>
+      <Name>product_small_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_small_9.vcxproj">
+      <Project>{3E0F871E-A2B1-3A76-A81B-9279F1B4A473}</Project>
+      <Name>product_small_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_symm_1.vcxproj">
+      <Project>{DDE46451-FF5C-3F81-97D9-4B7F5D846A2A}</Project>
+      <Name>product_symm_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_symm_2.vcxproj">
+      <Project>{E908E247-E88F-32CF-B975-3F959CAE451F}</Project>
+      <Name>product_symm_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_symm_3.vcxproj">
+      <Project>{19FD35A6-551F-3239-BEDC-1606581A0867}</Project>
+      <Name>product_symm_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_symm_4.vcxproj">
+      <Project>{B0A2AB06-94EC-35AE-8CEF-0C0D97E73B1D}</Project>
+      <Name>product_symm_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_symm_5.vcxproj">
+      <Project>{90748AC8-F5D0-37FD-AB76-D59A47ACE84D}</Project>
+      <Name>product_symm_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_symm_6.vcxproj">
+      <Project>{1595ECAF-A302-3085-9CDF-C3E9012AC3F0}</Project>
+      <Name>product_symm_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_symm_7.vcxproj">
+      <Project>{8B0D4843-F653-3F7D-B458-BCD46D2FA713}</Project>
+      <Name>product_symm_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_symm_8.vcxproj">
+      <Project>{EFF49DFD-2776-3DEB-8CD4-56A0B24C5747}</Project>
+      <Name>product_symm_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_syrk_1.vcxproj">
+      <Project>{E9D72D60-7BAC-32D7-BAE4-7F2995C1EE71}</Project>
+      <Name>product_syrk_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_syrk_2.vcxproj">
+      <Project>{1BB8D3A4-6BFB-355B-B8BF-23070B628261}</Project>
+      <Name>product_syrk_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_syrk_3.vcxproj">
+      <Project>{B4EF4BA0-006E-392A-822D-8551C0B1ACB4}</Project>
+      <Name>product_syrk_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_syrk_4.vcxproj">
+      <Project>{9430223C-642E-3C8B-A89D-EDA9F14D1560}</Project>
+      <Name>product_syrk_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_1.vcxproj">
+      <Project>{9AD4FB0A-0D5C-328D-BF15-97D092EE84F0}</Project>
+      <Name>product_trmm_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_11.vcxproj">
+      <Project>{86A457DC-7D5E-3EF6-B669-BD8EB4050F9F}</Project>
+      <Name>product_trmm_11</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_111.vcxproj">
+      <Project>{989D2EDE-D6A0-3DB3-B54B-05A7F3555B35}</Project>
+      <Name>product_trmm_111</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_112.vcxproj">
+      <Project>{6DA4CF84-7476-34D3-BC6D-16B68930E6F8}</Project>
+      <Name>product_trmm_112</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_113.vcxproj">
+      <Project>{9CD42F52-032B-3956-BFE7-E5959C355B9A}</Project>
+      <Name>product_trmm_113</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_114.vcxproj">
+      <Project>{5FD741D4-A147-3DE4-9BD1-5A6470B1641D}</Project>
+      <Name>product_trmm_114</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_12.vcxproj">
+      <Project>{E3B84829-3558-3121-8BC2-9AB51B3C3988}</Project>
+      <Name>product_trmm_12</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_121.vcxproj">
+      <Project>{9F8E8794-C236-3515-9394-CC1611CBD45A}</Project>
+      <Name>product_trmm_121</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_122.vcxproj">
+      <Project>{8D4F947B-1ED3-3BDB-A9C2-E42AC88306F8}</Project>
+      <Name>product_trmm_122</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_123.vcxproj">
+      <Project>{1D809B4F-35A0-32BC-89B2-03FD71D4D904}</Project>
+      <Name>product_trmm_123</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_124.vcxproj">
+      <Project>{B4AE15AE-880B-3F34-8C78-BA5F20A9B3A3}</Project>
+      <Name>product_trmm_124</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_13.vcxproj">
+      <Project>{99ED999E-2A23-3C6B-8C34-72AA92128552}</Project>
+      <Name>product_trmm_13</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_131.vcxproj">
+      <Project>{ACCBFD31-649E-3303-B20F-ADB2464D0BFF}</Project>
+      <Name>product_trmm_131</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_132.vcxproj">
+      <Project>{1043CDD6-1750-381C-84FA-1D20FC0968E2}</Project>
+      <Name>product_trmm_132</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_133.vcxproj">
+      <Project>{79788877-4785-332C-9DFE-82A82041BB47}</Project>
+      <Name>product_trmm_133</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_134.vcxproj">
+      <Project>{79982ECE-7F0C-35BE-B574-9D2A75E78C1F}</Project>
+      <Name>product_trmm_134</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_14.vcxproj">
+      <Project>{FEB6EADE-01D4-3036-85FF-3916E9C6E660}</Project>
+      <Name>product_trmm_14</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_21.vcxproj">
+      <Project>{E2D6BFA9-2F35-35AE-B25C-44935356328A}</Project>
+      <Name>product_trmm_21</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_22.vcxproj">
+      <Project>{41EAA4AF-7DB7-3DB6-A571-FD9C5B432D43}</Project>
+      <Name>product_trmm_22</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_23.vcxproj">
+      <Project>{A73CAAB9-58A6-37B0-93AB-0130AF56C498}</Project>
+      <Name>product_trmm_23</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_24.vcxproj">
+      <Project>{F16C2B57-4FB9-3164-9C84-C1A85789B6BB}</Project>
+      <Name>product_trmm_24</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_31.vcxproj">
+      <Project>{826C7C21-E80D-35B8-B573-544944AB7A13}</Project>
+      <Name>product_trmm_31</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_32.vcxproj">
+      <Project>{AF5A3B9A-B2C6-386C-B235-E7010DF66998}</Project>
+      <Name>product_trmm_32</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_33.vcxproj">
+      <Project>{F9F0C1B3-25AA-3F0B-AF53-1C98C7A9D1A0}</Project>
+      <Name>product_trmm_33</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmm_34.vcxproj">
+      <Project>{35EAC683-383A-397E-A1F4-BD36279D6EEF}</Project>
+      <Name>product_trmm_34</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmv_1.vcxproj">
+      <Project>{5BE44C31-D37E-39B1-9E96-C035CE613555}</Project>
+      <Name>product_trmv_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmv_2.vcxproj">
+      <Project>{A3F27BF5-03DC-3ADB-8FA1-CA2E4340F1DE}</Project>
+      <Name>product_trmv_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmv_3.vcxproj">
+      <Project>{A1C7A197-4280-3020-842C-7AF4DDC256BA}</Project>
+      <Name>product_trmv_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmv_4.vcxproj">
+      <Project>{61C6E3EB-94D3-3766-B794-1D0D7E4DA1B3}</Project>
+      <Name>product_trmv_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmv_5.vcxproj">
+      <Project>{ACC676E4-EE77-3AA8-8BCF-A1042C51B9A8}</Project>
+      <Name>product_trmv_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trmv_6.vcxproj">
+      <Project>{D9C631BD-8E8C-3AA2-A7ED-763F4717041D}</Project>
+      <Name>product_trmv_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_1.vcxproj">
+      <Project>{7D2EA2D6-8782-3378-BEE9-BDC0DFE8A488}</Project>
+      <Name>product_trsolve_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_10.vcxproj">
+      <Project>{A65C8AD1-B2B2-3CA9-BCC4-CFAAFC92726E}</Project>
+      <Name>product_trsolve_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_11.vcxproj">
+      <Project>{61F37D30-4638-38FF-90D4-E697A62973EC}</Project>
+      <Name>product_trsolve_11</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_12.vcxproj">
+      <Project>{25EC551E-7764-3FB1-B9D6-126D0A50D254}</Project>
+      <Name>product_trsolve_12</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_13.vcxproj">
+      <Project>{3351DE37-3069-3220-B849-0431A3169974}</Project>
+      <Name>product_trsolve_13</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_14.vcxproj">
+      <Project>{24A14B6F-0356-3A8E-A80E-F5E8033B7D7A}</Project>
+      <Name>product_trsolve_14</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_2.vcxproj">
+      <Project>{2BE03C8B-88B5-3537-A8F3-3EB49E8A56A5}</Project>
+      <Name>product_trsolve_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_3.vcxproj">
+      <Project>{CB7309F9-30DE-3EEC-A9C4-F325AAFBB317}</Project>
+      <Name>product_trsolve_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_4.vcxproj">
+      <Project>{6C381C0C-8D30-344E-8C35-53FF6B20A2AD}</Project>
+      <Name>product_trsolve_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_5.vcxproj">
+      <Project>{412DF411-0A8B-3276-B83F-4D2B2694B5B3}</Project>
+      <Name>product_trsolve_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_6.vcxproj">
+      <Project>{98D14053-A33F-3D5F-B1E3-018486A69550}</Project>
+      <Name>product_trsolve_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_7.vcxproj">
+      <Project>{070336BE-BEC3-383B-8610-858B182E8A79}</Project>
+      <Name>product_trsolve_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_8.vcxproj">
+      <Project>{3833D403-ACD2-34FC-B9B3-75D3DAF424D3}</Project>
+      <Name>product_trsolve_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\product_trsolve_9.vcxproj">
+      <Project>{56F71AAD-D977-3794-8689-E4D7A44404FD}</Project>
+      <Name>product_trsolve_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_1.vcxproj">
+      <Project>{F66DBB63-9460-358A-B184-59878A1D642C}</Project>
+      <Name>qr_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_10.vcxproj">
+      <Project>{8A0C5BF3-A2DD-325D-B667-EB7E95EBDA2B}</Project>
+      <Name>qr_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_11.vcxproj">
+      <Project>{82B86B22-00CF-33DE-BDA1-78E482494B93}</Project>
+      <Name>qr_11</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_12.vcxproj">
+      <Project>{15B92D79-78CB-353F-9236-C7F222512E2E}</Project>
+      <Name>qr_12</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_2.vcxproj">
+      <Project>{0A61747F-B821-3F6A-A88A-3B36D6882926}</Project>
+      <Name>qr_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_3.vcxproj">
+      <Project>{93314364-4372-38EA-8D6E-9862B303F65D}</Project>
+      <Name>qr_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_4.vcxproj">
+      <Project>{834FE3E9-7B08-3B20-8367-0A2486AAF6BD}</Project>
+      <Name>qr_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_5.vcxproj">
+      <Project>{21125F45-9487-3DF1-9703-C9E55F2A8871}</Project>
+      <Name>qr_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_6.vcxproj">
+      <Project>{AADCBF70-E478-34BF-AA89-514057036AE3}</Project>
+      <Name>qr_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_7.vcxproj">
+      <Project>{FD0CCDD7-4D3C-3A94-BD61-559E5F419977}</Project>
+      <Name>qr_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_8.vcxproj">
+      <Project>{ABF50D08-0BF4-366C-9699-3EC8A738C067}</Project>
+      <Name>qr_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_9.vcxproj">
+      <Project>{9E1B2EF4-28EC-3B97-A674-FE1E11532393}</Project>
+      <Name>qr_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_colpivoting_1.vcxproj">
+      <Project>{4823F13D-BDCB-3625-96C9-9FC97C25FEFF}</Project>
+      <Name>qr_colpivoting_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_colpivoting_2.vcxproj">
+      <Project>{5C01BB68-4E47-36AD-8C46-C704458DC581}</Project>
+      <Name>qr_colpivoting_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_colpivoting_3.vcxproj">
+      <Project>{727094D4-C590-3330-8AB5-9A51FC0E006D}</Project>
+      <Name>qr_colpivoting_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_colpivoting_4.vcxproj">
+      <Project>{11B89ED1-3D22-3AED-8630-FA26907A1768}</Project>
+      <Name>qr_colpivoting_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_colpivoting_5.vcxproj">
+      <Project>{8F73AD10-24E4-3797-AEA4-2C540E4874FC}</Project>
+      <Name>qr_colpivoting_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_colpivoting_6.vcxproj">
+      <Project>{D907317F-2128-3B20-9873-62225F59EEE0}</Project>
+      <Name>qr_colpivoting_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_colpivoting_7.vcxproj">
+      <Project>{22E69041-C289-3FCE-988C-98DA00B8FF90}</Project>
+      <Name>qr_colpivoting_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_colpivoting_8.vcxproj">
+      <Project>{87FA1584-A623-3600-862E-19818C60D7B2}</Project>
+      <Name>qr_colpivoting_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_colpivoting_9.vcxproj">
+      <Project>{4A130C84-167E-3BB7-859B-4C06A5305883}</Project>
+      <Name>qr_colpivoting_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_fullpivoting_1.vcxproj">
+      <Project>{2AF3DD4B-9758-38F6-BED6-692BE31D865E}</Project>
+      <Name>qr_fullpivoting_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_fullpivoting_2.vcxproj">
+      <Project>{848A8A06-3880-3370-8CEA-82949EE714B3}</Project>
+      <Name>qr_fullpivoting_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_fullpivoting_3.vcxproj">
+      <Project>{E077CA16-30CF-358E-A76B-CD9A12A65DFB}</Project>
+      <Name>qr_fullpivoting_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_fullpivoting_4.vcxproj">
+      <Project>{0AFEA8FF-584A-3BC2-A7B5-3DA7090B6AB2}</Project>
+      <Name>qr_fullpivoting_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_fullpivoting_5.vcxproj">
+      <Project>{8DC5C7CD-A14D-3BBB-B5C8-9F27136C3BCC}</Project>
+      <Name>qr_fullpivoting_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_fullpivoting_6.vcxproj">
+      <Project>{7A9DB459-2E0E-3917-883D-D217A65CB5B8}</Project>
+      <Name>qr_fullpivoting_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_fullpivoting_7.vcxproj">
+      <Project>{125208E7-D5AD-39E7-AEB2-CE039F6D02C6}</Project>
+      <Name>qr_fullpivoting_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\qr_fullpivoting_8.vcxproj">
+      <Project>{9CA4E4ED-F5FA-3CCA-8648-1FF35F59DA3C}</Project>
+      <Name>qr_fullpivoting_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\rand.vcxproj">
+      <Project>{89214260-C20E-3D59-A143-C57ADAFBC50B}</Project>
+      <Name>rand</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\real_qz_1.vcxproj">
+      <Project>{59489DD4-280E-3A4B-AAFD-051EA7F47C90}</Project>
+      <Name>real_qz_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\real_qz_2.vcxproj">
+      <Project>{AD266FFD-D2A3-32F0-953D-3F2CD6DCF224}</Project>
+      <Name>real_qz_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\real_qz_3.vcxproj">
+      <Project>{B53DD89D-3CD9-3F73-BB31-6F13FE68385B}</Project>
+      <Name>real_qz_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\real_qz_4.vcxproj">
+      <Project>{181A2BEE-62B1-3DAB-A773-57C1AAC5AE03}</Project>
+      <Name>real_qz_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\redux_1.vcxproj">
+      <Project>{E47E211C-65F9-3458-848A-D2E6B7C78956}</Project>
+      <Name>redux_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\redux_2.vcxproj">
+      <Project>{E1299369-8294-3963-8F07-2AF19E70C9C0}</Project>
+      <Name>redux_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\redux_3.vcxproj">
+      <Project>{D4F64912-FE84-3142-9958-CB63DA146F3E}</Project>
+      <Name>redux_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\redux_4.vcxproj">
+      <Project>{9EAF86C6-F12F-3D2E-9BE9-B444CB8D3D83}</Project>
+      <Name>redux_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\redux_5.vcxproj">
+      <Project>{B4FCD3DE-E2D7-302E-9090-CFEB19E7724F}</Project>
+      <Name>redux_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\redux_6.vcxproj">
+      <Project>{F45852F8-1D20-35F5-8523-0B293826E7C1}</Project>
+      <Name>redux_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\redux_7.vcxproj">
+      <Project>{EC5EC40F-1B1E-3278-B64C-05694726BC69}</Project>
+      <Name>redux_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\redux_8.vcxproj">
+      <Project>{7D0D5EFE-37FB-317A-85FC-5BE960489024}</Project>
+      <Name>redux_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\ref_1.vcxproj">
+      <Project>{18105928-0D10-3010-8F09-21915BC3EDB9}</Project>
+      <Name>ref_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\ref_2.vcxproj">
+      <Project>{0EA5EF82-1875-368E-89F0-74B17FB3C7CC}</Project>
+      <Name>ref_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\ref_3.vcxproj">
+      <Project>{17DDD5D1-B53B-3678-9A9D-A05A210FAEB7}</Project>
+      <Name>ref_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\ref_4.vcxproj">
+      <Project>{1C5EEECF-22CF-32DD-A4E9-CB9F449A424B}</Project>
+      <Name>ref_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\ref_5.vcxproj">
+      <Project>{60C353AE-5103-3B2F-8532-690ADBF35F49}</Project>
+      <Name>ref_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\ref_6.vcxproj">
+      <Project>{0B09B7E6-A28E-37C2-9803-15C7CFA40152}</Project>
+      <Name>ref_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\ref_7.vcxproj">
+      <Project>{894691EC-07AF-3CEA-B889-6742E44E8E09}</Project>
+      <Name>ref_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\ref_8.vcxproj">
+      <Project>{20BC6055-5F5E-3FF2-B36B-022008F4C629}</Project>
+      <Name>ref_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\reshape.vcxproj">
+      <Project>{CAD06D6A-91DF-3C38-A4DA-C6739C280CC1}</Project>
+      <Name>reshape</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\resize.vcxproj">
+      <Project>{23F39AA5-94B2-3BEA-B118-435F14A7629A}</Project>
+      <Name>resize</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\rvalue_types_1.vcxproj">
+      <Project>{401A1890-CD3D-3241-AB82-BA34170461DF}</Project>
+      <Name>rvalue_types_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\rvalue_types_2.vcxproj">
+      <Project>{9145E819-A1D1-3ADD-8358-625475C829A6}</Project>
+      <Name>rvalue_types_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\rvalue_types_3.vcxproj">
+      <Project>{22320561-8FA7-3ED7-9314-F501CE1512DB}</Project>
+      <Name>rvalue_types_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\rvalue_types_4.vcxproj">
+      <Project>{AF7572D3-20FD-3BCD-9890-4FE600027E22}</Project>
+      <Name>rvalue_types_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\rvalue_types_5.vcxproj">
+      <Project>{B5A9F088-8026-3832-95C8-D9402535CBCF}</Project>
+      <Name>rvalue_types_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\schur_complex_1.vcxproj">
+      <Project>{8FCDC982-3F64-35A8-8797-C3421A891A11}</Project>
+      <Name>schur_complex_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\schur_complex_2.vcxproj">
+      <Project>{829E7D76-C115-3C3E-AC9C-CD52533362CD}</Project>
+      <Name>schur_complex_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\schur_complex_3.vcxproj">
+      <Project>{41941D1D-0B2D-32A8-8132-5F4D80CD9984}</Project>
+      <Name>schur_complex_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\schur_complex_4.vcxproj">
+      <Project>{51594D3B-426B-30FD-9EA9-D599A7A3EBB2}</Project>
+      <Name>schur_complex_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\schur_complex_5.vcxproj">
+      <Project>{EA9A3395-7E7D-3ED6-B5C1-6E677B8CCDFB}</Project>
+      <Name>schur_complex_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\schur_real_1.vcxproj">
+      <Project>{12F3E23C-3DA8-356E-91B0-08BCDF3BCF59}</Project>
+      <Name>schur_real_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\schur_real_2.vcxproj">
+      <Project>{AA457D9E-9B85-3A8C-8675-210E8FEE8F0F}</Project>
+      <Name>schur_real_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\schur_real_3.vcxproj">
+      <Project>{C9F4774D-8FE4-35EE-88C9-C7178C4772CE}</Project>
+      <Name>schur_real_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\schur_real_4.vcxproj">
+      <Project>{A41CBDFC-15C9-3EEA-AF67-14E94607FD61}</Project>
+      <Name>schur_real_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\schur_real_5.vcxproj">
+      <Project>{47A1404A-CA58-35F5-9D60-2EBAB585ABBA}</Project>
+      <Name>schur_real_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\selfadjoint_1.vcxproj">
+      <Project>{0338DD38-43E9-334C-A2D6-AD8DC4D27597}</Project>
+      <Name>selfadjoint_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\selfadjoint_2.vcxproj">
+      <Project>{DD9715E4-782D-3CEB-8D73-A2AFC93661EF}</Project>
+      <Name>selfadjoint_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\selfadjoint_3.vcxproj">
+      <Project>{D12472B8-8536-39A0-B590-81BB2594F138}</Project>
+      <Name>selfadjoint_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\selfadjoint_4.vcxproj">
+      <Project>{42D1AB3F-DC0B-3D9C-A43A-287BDF462B36}</Project>
+      <Name>selfadjoint_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\selfadjoint_5.vcxproj">
+      <Project>{A3B3BAB0-3384-394F-B135-5462C664D243}</Project>
+      <Name>selfadjoint_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\simplicial_cholesky_11.vcxproj">
+      <Project>{5B0B634D-912F-3A19-9400-B522A022562F}</Project>
+      <Name>simplicial_cholesky_11</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\simplicial_cholesky_12.vcxproj">
+      <Project>{FE957F12-4344-367B-AE4E-CF2BE9B52B54}</Project>
+      <Name>simplicial_cholesky_12</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\simplicial_cholesky_13.vcxproj">
+      <Project>{09C63E53-4D19-3F10-B1CD-C7D3AEC3D67A}</Project>
+      <Name>simplicial_cholesky_13</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\simplicial_cholesky_21.vcxproj">
+      <Project>{39DB62C1-2CED-38D0-BC20-FA416F11035E}</Project>
+      <Name>simplicial_cholesky_21</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\simplicial_cholesky_22.vcxproj">
+      <Project>{47CE0C48-7657-35AC-BD44-C0BA3D73E4CD}</Project>
+      <Name>simplicial_cholesky_22</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\simplicial_cholesky_23.vcxproj">
+      <Project>{69F1FAFF-D85B-3AD2-9F86-1059EFBE4D1A}</Project>
+      <Name>simplicial_cholesky_23</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sizeof.vcxproj">
+      <Project>{C54D8E8D-ABED-379B-AA6E-8A618C1A1209}</Project>
+      <Name>sizeof</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sizeoverflow.vcxproj">
+      <Project>{E246D1A5-1594-3F23-BC0D-A6A9295E754F}</Project>
+      <Name>sizeoverflow</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\smallvectors.vcxproj">
+      <Project>{A02D7479-A195-3633-A213-9B0724FE1B1D}</Project>
+      <Name>smallvectors</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_basic_1.vcxproj">
+      <Project>{9C4E0AEE-4E13-3FC1-804C-38F081E8D584}</Project>
+      <Name>sparse_basic_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_basic_2.vcxproj">
+      <Project>{40D87579-D6A8-3B2D-BB5A-FA14243136F1}</Project>
+      <Name>sparse_basic_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_basic_3.vcxproj">
+      <Project>{AEDBD4F7-26DF-3091-96A2-B3359289A2BA}</Project>
+      <Name>sparse_basic_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_basic_4.vcxproj">
+      <Project>{9B13DFC1-5296-3598-9D00-CB1396F2ABA7}</Project>
+      <Name>sparse_basic_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_basic_5.vcxproj">
+      <Project>{5AF09FE7-6A4D-380D-8F79-63B941EDEEF9}</Project>
+      <Name>sparse_basic_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_basic_6.vcxproj">
+      <Project>{F105D935-EE94-3A5B-9302-AEFF1317C4B6}</Project>
+      <Name>sparse_basic_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_basic_7.vcxproj">
+      <Project>{2CD682F8-FBC3-3A68-9A77-C2A7A0C3DC03}</Project>
+      <Name>sparse_basic_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_block_1.vcxproj">
+      <Project>{C563D75F-BA8C-3D33-927E-74181E377254}</Project>
+      <Name>sparse_block_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_block_2.vcxproj">
+      <Project>{F0815914-F0EC-3E08-B5D1-53C62327EF00}</Project>
+      <Name>sparse_block_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_block_3.vcxproj">
+      <Project>{90D14E59-DE9E-3A3D-A218-1DC695CDBDFA}</Project>
+      <Name>sparse_block_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_block_4.vcxproj">
+      <Project>{05D101E6-FD7D-304E-9FAC-9029C5B376E2}</Project>
+      <Name>sparse_block_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_block_5.vcxproj">
+      <Project>{285C89C5-A1C3-39DB-BCE6-3A054934F2CA}</Project>
+      <Name>sparse_block_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_permutations_1.vcxproj">
+      <Project>{8C253571-0FEF-3EFB-BC41-2ADE2DAEC236}</Project>
+      <Name>sparse_permutations_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_permutations_2.vcxproj">
+      <Project>{1A4B2D77-377D-3A00-839A-FA7EFE3D301D}</Project>
+      <Name>sparse_permutations_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_product_1.vcxproj">
+      <Project>{900F779E-DB9B-3221-8E78-27E9881205D1}</Project>
+      <Name>sparse_product_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_product_2.vcxproj">
+      <Project>{8094A8A9-59EB-33EF-9369-72E695F4A87F}</Project>
+      <Name>sparse_product_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_product_3.vcxproj">
+      <Project>{A2A93EDE-EEAA-35AB-A793-8561744EC43A}</Project>
+      <Name>sparse_product_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_product_4.vcxproj">
+      <Project>{8FB7BE37-EFB0-3CA1-9074-65C0FF54DA69}</Project>
+      <Name>sparse_product_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_product_5.vcxproj">
+      <Project>{5D6C9F02-6C82-3EEF-AE44-39C5CB052F17}</Project>
+      <Name>sparse_product_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_ref_1.vcxproj">
+      <Project>{0B4FF169-051E-38DF-A50A-461B1388FDA5}</Project>
+      <Name>sparse_ref_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_ref_2.vcxproj">
+      <Project>{AFC39A30-2A6E-3ED3-B25C-C0DB459798B3}</Project>
+      <Name>sparse_ref_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_ref_3.vcxproj">
+      <Project>{4CC7F85A-5CA3-3F4D-B7E1-A03F9168F6CD}</Project>
+      <Name>sparse_ref_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_solvers_1.vcxproj">
+      <Project>{2021CBDA-24AB-36A0-9BE4-81A8B2B83457}</Project>
+      <Name>sparse_solvers_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_solvers_2.vcxproj">
+      <Project>{D02612EC-2419-3FA2-A83E-C821C31A90E5}</Project>
+      <Name>sparse_solvers_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_vector_1.vcxproj">
+      <Project>{FF30038B-1720-3EBE-8878-5A20655923C0}</Project>
+      <Name>sparse_vector_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparse_vector_2.vcxproj">
+      <Project>{AE4E2CBD-0C2F-3D60-874F-DBF535B5F717}</Project>
+      <Name>sparse_vector_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparselu_1.vcxproj">
+      <Project>{A86DF85F-6CB4-3B5A-A064-BB4E3AFD0F1D}</Project>
+      <Name>sparselu_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparselu_2.vcxproj">
+      <Project>{3F356569-AA96-376D-A9E8-30F9A7186857}</Project>
+      <Name>sparselu_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparselu_3.vcxproj">
+      <Project>{FC86F9C9-3C91-382E-AA2E-355B457341D6}</Project>
+      <Name>sparselu_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparselu_4.vcxproj">
+      <Project>{54E139F7-81FC-3B34-9F4C-156E0B9215E0}</Project>
+      <Name>sparselu_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparseqr_1.vcxproj">
+      <Project>{873A7B54-C1F5-3D49-AF0E-2121B03E59B7}</Project>
+      <Name>sparseqr_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\sparseqr_2.vcxproj">
+      <Project>{6B6DD8B5-2115-36F5-9763-25B7A342FB5C}</Project>
+      <Name>sparseqr_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\special_numbers_1.vcxproj">
+      <Project>{E0FD1A98-39CB-3981-A1B3-374E7BDD1754}</Project>
+      <Name>special_numbers_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stable_norm_1.vcxproj">
+      <Project>{B5A6747A-BD7D-3E77-8FFE-C8FC478E2D27}</Project>
+      <Name>stable_norm_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stable_norm_2.vcxproj">
+      <Project>{7D2852E7-C7C0-3D63-9883-25FE82827A0C}</Project>
+      <Name>stable_norm_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stable_norm_3.vcxproj">
+      <Project>{A5BCA09A-13EE-3E7E-A5D7-4BEE57B7B581}</Project>
+      <Name>stable_norm_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stable_norm_4.vcxproj">
+      <Project>{C2143CC8-C189-3D46-9E9E-AEF8A1DC431B}</Project>
+      <Name>stable_norm_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stable_norm_5.vcxproj">
+      <Project>{799E01FA-7B0E-3D01-B9DF-8504B4E6C242}</Project>
+      <Name>stable_norm_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stable_norm_6.vcxproj">
+      <Project>{1C62CD5F-526A-3F79-969C-80141B55FB13}</Project>
+      <Name>stable_norm_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stddeque_1.vcxproj">
+      <Project>{382779F0-666D-3249-81D8-232943ED0343}</Project>
+      <Name>stddeque_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stddeque_2.vcxproj">
+      <Project>{F325EE42-2E1C-3A7B-B42C-333739588E53}</Project>
+      <Name>stddeque_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stddeque_3.vcxproj">
+      <Project>{FF7A8F93-5149-3BE4-8CBA-31EFEC23FC21}</Project>
+      <Name>stddeque_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stddeque_4.vcxproj">
+      <Project>{F129B9BE-73D7-391F-83AE-37D8D1BC6951}</Project>
+      <Name>stddeque_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stddeque_5.vcxproj">
+      <Project>{F828B31B-8397-3553-978B-4930156A797D}</Project>
+      <Name>stddeque_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stddeque_overload_1.vcxproj">
+      <Project>{CF63EB81-7FFC-305D-A43B-DB5A99A0CAA7}</Project>
+      <Name>stddeque_overload_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stddeque_overload_2.vcxproj">
+      <Project>{AD019149-60EE-3BBB-80B9-D62A2BAC9F92}</Project>
+      <Name>stddeque_overload_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stddeque_overload_3.vcxproj">
+      <Project>{36C66BC7-DA0D-36EE-9F32-F744CD7616DA}</Project>
+      <Name>stddeque_overload_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stddeque_overload_4.vcxproj">
+      <Project>{8925AEB0-0389-3B8D-B09E-4A8BFB6766A0}</Project>
+      <Name>stddeque_overload_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stddeque_overload_5.vcxproj">
+      <Project>{C1B80828-BCE8-3714-8029-71949562A47D}</Project>
+      <Name>stddeque_overload_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdlist_1.vcxproj">
+      <Project>{C6FDA163-2263-3D9E-A928-EAD724AB9653}</Project>
+      <Name>stdlist_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdlist_2.vcxproj">
+      <Project>{28E30167-3727-3B2A-A249-796CBC197476}</Project>
+      <Name>stdlist_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdlist_3.vcxproj">
+      <Project>{9204186B-BC36-32F1-8C6C-30D1D257C1D5}</Project>
+      <Name>stdlist_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdlist_4.vcxproj">
+      <Project>{8698A122-55B4-3551-8446-13CFAA600F68}</Project>
+      <Name>stdlist_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdlist_5.vcxproj">
+      <Project>{20B02FE9-76B5-3FDF-A0F6-A8FD98451363}</Project>
+      <Name>stdlist_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdlist_overload_1.vcxproj">
+      <Project>{E733A42B-2EA5-3497-A48F-2C7D45BE2EFF}</Project>
+      <Name>stdlist_overload_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdlist_overload_2.vcxproj">
+      <Project>{5EFB0034-7D40-37A2-9382-E68B234C4203}</Project>
+      <Name>stdlist_overload_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdlist_overload_3.vcxproj">
+      <Project>{7AE9A3D3-4564-38CA-A75A-ABE7F7862A3C}</Project>
+      <Name>stdlist_overload_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdlist_overload_4.vcxproj">
+      <Project>{3D2B640E-FB89-3D71-B59D-7E22090E3513}</Project>
+      <Name>stdlist_overload_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdlist_overload_5.vcxproj">
+      <Project>{ABD4C9A3-059A-30EE-A4B9-468DAD1A0F16}</Project>
+      <Name>stdlist_overload_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdvector_1.vcxproj">
+      <Project>{3E6C4F88-8BAE-3327-9EF8-44930B5EF366}</Project>
+      <Name>stdvector_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdvector_2.vcxproj">
+      <Project>{6188F012-9871-3D14-95FE-6423890108DA}</Project>
+      <Name>stdvector_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdvector_3.vcxproj">
+      <Project>{3A549CBF-E4A1-3B9F-B0F3-BC84813C060A}</Project>
+      <Name>stdvector_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdvector_4.vcxproj">
+      <Project>{4CFFC0CB-B013-38DD-A188-82F1EB94CA6A}</Project>
+      <Name>stdvector_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdvector_5.vcxproj">
+      <Project>{AA788AB8-8842-3B19-93B8-463270C217A4}</Project>
+      <Name>stdvector_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdvector_overload_1.vcxproj">
+      <Project>{E0CC0EEC-3974-35C4-A256-3537425EBB8F}</Project>
+      <Name>stdvector_overload_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdvector_overload_2.vcxproj">
+      <Project>{9A1C6A7F-7744-3278-A5B0-CD41ED74FE42}</Project>
+      <Name>stdvector_overload_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdvector_overload_3.vcxproj">
+      <Project>{0AEBBEFB-FE74-39A8-A7C9-FF504580E232}</Project>
+      <Name>stdvector_overload_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdvector_overload_4.vcxproj">
+      <Project>{85A4546F-DF8B-3091-984F-098E0A45E3A7}</Project>
+      <Name>stdvector_overload_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stdvector_overload_5.vcxproj">
+      <Project>{A259ACA8-F311-3D83-91AE-E009570FA7EE}</Project>
+      <Name>stdvector_overload_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\stl_iterators_1.vcxproj">
+      <Project>{5BC0C0AD-5CF1-392A-9DF8-7704B30E942F}</Project>
+      <Name>stl_iterators_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\swap_1.vcxproj">
+      <Project>{3E109B7C-D159-3003-A117-01506E7BB34A}</Project>
+      <Name>swap_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\swap_2.vcxproj">
+      <Project>{F637D35C-7A81-3FB7-8791-9788A5110457}</Project>
+      <Name>swap_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\swap_3.vcxproj">
+      <Project>{1A1CD181-52B8-3022-A5BC-2CDE7F71F8C1}</Project>
+      <Name>swap_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\swap_4.vcxproj">
+      <Project>{D466FD7E-E257-307F-9461-D7386FD394D1}</Project>
+      <Name>swap_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\symbolic_index_1.vcxproj">
+      <Project>{D5032FBC-0BCA-3BBB-AF4D-08EADC2B275B}</Project>
+      <Name>symbolic_index_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\symbolic_index_2.vcxproj">
+      <Project>{A27FD7B3-BF02-363A-B320-E1D83142E609}</Project>
+      <Name>symbolic_index_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\triangular_1.vcxproj">
+      <Project>{89F2CA97-DE68-3A1F-B031-CECB6ACEDA94}</Project>
+      <Name>triangular_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\triangular_100.vcxproj">
+      <Project>{0ACDA72D-C26A-3988-B53F-5BE19B1F5B3F}</Project>
+      <Name>triangular_100</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\triangular_2.vcxproj">
+      <Project>{C6BFBB35-6F3A-3026-9C3A-67C0DAA35B5E}</Project>
+      <Name>triangular_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\triangular_3.vcxproj">
+      <Project>{8E27269D-DAE4-3625-AF2A-00020C134A18}</Project>
+      <Name>triangular_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\triangular_4.vcxproj">
+      <Project>{2266BAA1-5E82-3DB3-A33A-5FD7C7F6D25C}</Project>
+      <Name>triangular_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\triangular_5.vcxproj">
+      <Project>{8EEF409E-7E23-34C1-A1C8-95248255A188}</Project>
+      <Name>triangular_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\triangular_6.vcxproj">
+      <Project>{3DE6003E-554A-3736-8F14-1ABFA0087A5A}</Project>
+      <Name>triangular_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\triangular_7.vcxproj">
+      <Project>{8FEF4303-001E-300C-B2E3-5A0C5B1F8638}</Project>
+      <Name>triangular_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\triangular_8.vcxproj">
+      <Project>{11DA9E50-2AB6-3AD4-8C81-C35FCA6A4350}</Project>
+      <Name>triangular_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\triangular_9.vcxproj">
+      <Project>{3D23A55D-4BE2-3FEF-8E02-72AA40A27C38}</Project>
+      <Name>triangular_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\type_alias.vcxproj">
+      <Project>{D76260C4-0B98-338D-958E-7395CF4DDE93}</Project>
+      <Name>type_alias</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\umeyama_1.vcxproj">
+      <Project>{D97DE8FE-2FF4-3D29-BF73-56709C50CDF7}</Project>
+      <Name>umeyama_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\umeyama_2.vcxproj">
+      <Project>{0800F157-2BF1-37C8-8C85-E3D90FBF5194}</Project>
+      <Name>umeyama_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\umeyama_3.vcxproj">
+      <Project>{84C142D8-9019-3C09-BD18-671D3662DE84}</Project>
+      <Name>umeyama_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\umeyama_4.vcxproj">
+      <Project>{E703C96D-0A70-3188-9E04-EAD2CB1F28FE}</Project>
+      <Name>umeyama_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\umeyama_5.vcxproj">
+      <Project>{24388CD0-06C2-3822-8D73-0739835E6049}</Project>
+      <Name>umeyama_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\umeyama_6.vcxproj">
+      <Project>{F036BA9A-6FC3-3935-83C4-0E02D10449E2}</Project>
+      <Name>umeyama_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\umeyama_7.vcxproj">
+      <Project>{95CBFE74-AF18-32DF-B583-D9B31FE36BED}</Project>
+      <Name>umeyama_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\umeyama_8.vcxproj">
+      <Project>{609A295F-20B2-31CC-B47D-326CADCC9184}</Project>
+      <Name>umeyama_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\unalignedcount.vcxproj">
+      <Project>{576D92F2-EA89-340B-A303-68A99AA3C156}</Project>
+      <Name>unalignedcount</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\upperbidiagonalization_1.vcxproj">
+      <Project>{B7A98492-D77C-33B0-B9D7-95B270B3593B}</Project>
+      <Name>upperbidiagonalization_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\upperbidiagonalization_2.vcxproj">
+      <Project>{7FF1B739-4832-369C-971B-5297B6E45AA1}</Project>
+      <Name>upperbidiagonalization_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\upperbidiagonalization_3.vcxproj">
+      <Project>{F7135BDA-E1C6-3403-9105-47080FB68326}</Project>
+      <Name>upperbidiagonalization_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\upperbidiagonalization_4.vcxproj">
+      <Project>{7C9095CE-7DC7-39A6-9291-AFE9E1735542}</Project>
+      <Name>upperbidiagonalization_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\upperbidiagonalization_5.vcxproj">
+      <Project>{3AE60B90-9F5B-305E-A0A0-1AA37EDBA91B}</Project>
+      <Name>upperbidiagonalization_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\upperbidiagonalization_6.vcxproj">
+      <Project>{A2C063DB-1B75-3CDA-BF8D-6FABB5DA75A6}</Project>
+      <Name>upperbidiagonalization_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\upperbidiagonalization_7.vcxproj">
+      <Project>{AFC4CD50-68BE-3A14-A2E9-6541191F8329}</Project>
+      <Name>upperbidiagonalization_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\vectorization_logic_1.vcxproj">
+      <Project>{B7EF7F29-32CB-3F34-8313-7552B99C375B}</Project>
+      <Name>vectorization_logic_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\vectorization_logic_2.vcxproj">
+      <Project>{DE931636-95AB-32DF-9C2D-1FF62DA28203}</Project>
+      <Name>vectorization_logic_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\vectorwiseop_1.vcxproj">
+      <Project>{53828E78-DF69-3394-A929-786A971E2E6D}</Project>
+      <Name>vectorwiseop_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\vectorwiseop_2.vcxproj">
+      <Project>{3EA2D84D-ADA1-33F8-A2F0-FAEA4604CCDE}</Project>
+      <Name>vectorwiseop_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\vectorwiseop_3.vcxproj">
+      <Project>{3E9C2ED6-FE42-3C6D-9D59-B2A6078B366A}</Project>
+      <Name>vectorwiseop_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\vectorwiseop_4.vcxproj">
+      <Project>{EEDCC7F7-089C-3341-ABD1-8F765C98AB1F}</Project>
+      <Name>vectorwiseop_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\vectorwiseop_5.vcxproj">
+      <Project>{0D53F330-A65E-39DF-894E-29C20BB67683}</Project>
+      <Name>vectorwiseop_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\vectorwiseop_6.vcxproj">
+      <Project>{5C91DFE9-9237-3DE6-A0A4-B140FB57D790}</Project>
+      <Name>vectorwiseop_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\vectorwiseop_7.vcxproj">
+      <Project>{531E6874-7A16-3C54-A70C-FFF2C3BB63AC}</Project>
+      <Name>vectorwiseop_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\visitor_1.vcxproj">
+      <Project>{3C36093A-C1E6-360F-93C9-91622132DB3C}</Project>
+      <Name>visitor_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\visitor_10.vcxproj">
+      <Project>{DBE7666E-4F14-3BD6-8813-129599AF9511}</Project>
+      <Name>visitor_10</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\visitor_2.vcxproj">
+      <Project>{4B821390-BA36-337D-AFC9-2C62EAC0E9DA}</Project>
+      <Name>visitor_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\visitor_3.vcxproj">
+      <Project>{362C248B-BFB1-352F-9F87-24C70EDA3567}</Project>
+      <Name>visitor_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\visitor_4.vcxproj">
+      <Project>{5F99CB7A-2326-3D97-A29E-71CC4F6DF35C}</Project>
+      <Name>visitor_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\visitor_5.vcxproj">
+      <Project>{48D44421-2CCB-398C-8E73-384F44C3338F}</Project>
+      <Name>visitor_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\visitor_6.vcxproj">
+      <Project>{85CD6307-BB9F-310C-B2B1-BD2D9FA2346A}</Project>
+      <Name>visitor_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\visitor_7.vcxproj">
+      <Project>{906B1EC8-C7A5-352F-879B-BD3BF0060E93}</Project>
+      <Name>visitor_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\visitor_8.vcxproj">
+      <Project>{4D670637-701F-3ED4-95DF-D2AD5895F853}</Project>
+      <Name>visitor_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\visitor_9.vcxproj">
+      <Project>{CC4DC28A-B712-3AFE-B722-41DBDA14AFD3}</Project>
+      <Name>visitor_9</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\test\zerosized.vcxproj">
+      <Project>{24DF1D9F-52F9-3C14-AB60-5ADE14B08FC9}</Project>
+      <Name>zerosized</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

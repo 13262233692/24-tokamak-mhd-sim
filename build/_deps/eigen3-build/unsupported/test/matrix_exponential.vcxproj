@@ -1,0 +1,214 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{E4BEB493-C69F-3888-8669-D8E0FF420753}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>matrix_exponential</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\..\..\test;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\..\..\unsupported;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\..\..\Eigen;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\..\..\test;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\..\..\test;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\..\..\unsupported;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\..\..\Eigen;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\..\..\test;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\..\..\test;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\..\..\unsupported;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\..\..\Eigen;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\..\..\test;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\..\..\test;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\..\..\unsupported;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\..\..\Eigen;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\..\..\test;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\unsupported\test\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-src/unsupported/test/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/SOLO-9/24-tokamak-mhd-sim -BD:/SOLO-9/24-tokamak-mhd-sim/build --check-stamp-file D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-build/unsupported/test/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindCUDA.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindCUDA\select_compute_arch.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindAdolc.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindFFTW.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindGoogleHash.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindMPFR.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindMPREAL.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-src/unsupported/test/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/SOLO-9/24-tokamak-mhd-sim -BD:/SOLO-9/24-tokamak-mhd-sim/build --check-stamp-file D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-build/unsupported/test/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindCUDA.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindCUDA\select_compute_arch.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindAdolc.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindFFTW.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindGoogleHash.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindMPFR.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindMPREAL.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-src/unsupported/test/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/SOLO-9/24-tokamak-mhd-sim -BD:/SOLO-9/24-tokamak-mhd-sim/build --check-stamp-file D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-build/unsupported/test/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindCUDA.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindCUDA\select_compute_arch.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindAdolc.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindFFTW.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindGoogleHash.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindMPFR.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindMPREAL.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-src/unsupported/test/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/SOLO-9/24-tokamak-mhd-sim -BD:/SOLO-9/24-tokamak-mhd-sim/build --check-stamp-file D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-build/unsupported/test/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.3\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindCUDA.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindCUDA\select_compute_arch.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindPkgConfig.cmake;C:\Program Files\CMake\share\cmake-4.3\Modules\FindThreads.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindAdolc.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindFFTW.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindGoogleHash.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindMPFR.cmake;D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-src\cmake\FindMPREAL.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\ZERO_CHECK.vcxproj">
+      <Project>{F16F5FA5-D5F2-3F64-84E1-78F160C5465B}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\matrix_exponential_1.vcxproj">
+      <Project>{5C958B59-C5D6-34BB-AD0B-A0F6ECD5624D}</Project>
+      <Name>matrix_exponential_1</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\matrix_exponential_2.vcxproj">
+      <Project>{E33A2568-4600-37CD-B2CE-4D6A70DF21CB}</Project>
+      <Name>matrix_exponential_2</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\matrix_exponential_3.vcxproj">
+      <Project>{A4555A32-90A8-3414-A71A-35524BAD3249}</Project>
+      <Name>matrix_exponential_3</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\matrix_exponential_4.vcxproj">
+      <Project>{F3968A13-9C81-378A-8E13-07C3DA02090F}</Project>
+      <Name>matrix_exponential_4</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\matrix_exponential_5.vcxproj">
+      <Project>{49A42492-858C-3F16-BA7E-EC1634F6FD72}</Project>
+      <Name>matrix_exponential_5</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\matrix_exponential_6.vcxproj">
+      <Project>{AC873F58-8BCC-34C7-99AE-136BA558E40D}</Project>
+      <Name>matrix_exponential_6</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\matrix_exponential_7.vcxproj">
+      <Project>{9237CA33-6AE5-3F3B-98D9-3AE2CB00D7C8}</Project>
+      <Name>matrix_exponential_7</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\matrix_exponential_8.vcxproj">
+      <Project>{5A40D9EE-E920-308C-AD98-C9C5F15E892B}</Project>
+      <Name>matrix_exponential_8</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\SOLO-9\24-tokamak-mhd-sim\build\_deps\eigen3-build\unsupported\test\matrix_exponential_9.vcxproj">
+      <Project>{B69381B4-AC92-3FF9-859B-6663D68043AD}</Project>
+      <Name>matrix_exponential_9</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

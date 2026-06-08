@@ -1,0 +1,10 @@
+^D:\SOLO-9\24-TOKAMAK-MHD-SIM\BUILD\CMAKEFILES\6A549D1393E7CC07354E5BE5727EF60A\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/SOLO-9/24-tokamak-mhd-sim -BD:/SOLO-9/24-tokamak-mhd-sim/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/SOLO-9/24-tokamak-mhd-sim/build/tokamak-mhd-sim.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

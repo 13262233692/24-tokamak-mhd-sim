@@ -1,0 +1,7 @@
+D:\SOLO-9\24-tokamak-mhd-sim\src\main.cpp;D:\SOLO-9\24-tokamak-mhd-sim\build\mhd_sim.dir\Release\main.obj
+D:\SOLO-9\24-tokamak-mhd-sim\src\toroidal_grid.cpp;D:\SOLO-9\24-tokamak-mhd-sim\build\mhd_sim.dir\Release\toroidal_grid.obj
+D:\SOLO-9\24-tokamak-mhd-sim\src\mpi_domain.cpp;D:\SOLO-9\24-tokamak-mhd-sim\build\mhd_sim.dir\Release\mpi_domain.obj
+D:\SOLO-9\24-tokamak-mhd-sim\src\mhd_equations.cpp;D:\SOLO-9\24-tokamak-mhd-sim\build\mhd_sim.dir\Release\mhd_equations.obj
+D:\SOLO-9\24-tokamak-mhd-sim\src\sparse_solver.cpp;D:\SOLO-9\24-tokamak-mhd-sim\build\mhd_sim.dir\Release\sparse_solver.obj
+D:\SOLO-9\24-tokamak-mhd-sim\src\hdf5_writer.cpp;D:\SOLO-9\24-tokamak-mhd-sim\build\mhd_sim.dir\Release\hdf5_writer.obj
+D:\SOLO-9\24-tokamak-mhd-sim\src\time_integrator.cpp;D:\SOLO-9\24-tokamak-mhd-sim\build\mhd_sim.dir\Release\time_integrator.obj

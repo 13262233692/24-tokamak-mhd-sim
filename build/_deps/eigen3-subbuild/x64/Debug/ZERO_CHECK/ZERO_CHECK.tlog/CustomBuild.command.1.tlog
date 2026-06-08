@@ -1,0 +1,10 @@
+^D:\SOLO-9\24-TOKAMAK-MHD-SIM\BUILD\_DEPS\EIGEN3-SUBBUILD\CMAKEFILES\0029272E4F50E75BC2F926569F9D7A05\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-subbuild -BD:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/SOLO-9/24-tokamak-mhd-sim/build/_deps/eigen3-subbuild/eigen3-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
